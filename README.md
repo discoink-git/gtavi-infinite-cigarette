@@ -1,21 +1,34 @@
 # Infinite Cigarette & Hands-Free Mouth (GTA VI — VISE Luau)
 
-**Version:** 1.0 (Release)  
+**Version:** 1.1 (Release)  
 **Target Build:** GTA VI 1.0.2.1  
 **Requirement:** VISE (VI Script Extender) with `vise-luau` enabled
 
 ## Features
-- **Infinite Cigarette Duration:** Never burns out or auto-discards (even when holding `SMOKE` continuously, or lighting a second cigarette while one is in your mouth). Native manual `DROP` works normally.
-- **Hands-Free Lit Cigarette in Mouth:** Press **`D-Pad Left`** (Controller) or **`C`** (Keyboard) once the cigarette is lit to keep it in your mouth with a subtle ember glow while freeing your hands. Press again to drop it naturally onto the ground with physics.
+- **All GTA VI Smokeables Supported:** Works seamlessly with **Cigarettes**, **Macizo Cigar**, **Joint**, and **Driip Vape** (strictly scoped to smokeables — never interferes with food, drinks, or medicine).
+- **Infinite Duration + Long-Puff Buffs Preserved:** Never burns out or auto-discards (even when holding `SMOKE` continuously, or lighting a second smokeable while one is already in your mouth). Every long puff still grants the item's buff (Focus / Health / Stamina) natively and consistently, while manual `DROP` works normally.
+- **Hands-Free Mouth Mode:** Press **`D-Pad Left`** (Controller) or **`C`** (Keyboard) once lit/ready to hold your cigarette, cigar, joint, or vape in your character's mouth while freeing both hands. Cigarettes, cigars, and joints feature a subtle ember glow on the tip (automatically disabled for Driip Vape). Press again to drop naturally onto the ground with physics.
+- **Per-Item Mouth Pose & Orbital Face Camera (`End`):** Opens cleanly with **no background blur** and adaptive Keyboard/Mouse ↔ Controller prompts. Selecting **Adjust Mouth Position** smoothly zooms the camera close to your character's face so you can orbit around the head (`Mouse` / `WASD` / `Right Stick`) and zoom (`Z`/`X` or `LT`/`RT`) while tweaking offsets and true-degree rotations live with Left/Right arrows. Each smokeable (`cigarette`, `cigar`, `joint`, `vape`) saves its own mouth pose per character.
 - **15 Languages (Auto-Detected):** Automatically matches the in-game language (`LOCALIZATION::GET_CURRENT_LANGUAGE`): English, Portuguese, Spanish, French, German, Italian, Polish, Russian, Japanese, Korean, Simplified Chinese, Traditional Chinese, Turkish, Arabic, and Vietnamese.
-- **Live Keyboard/Mouse ↔ Controller HUD:** Dynamically switches between native-style key cap and directional highlighted D-Pad icon as you play.
-- **Live Calibration Menu (`End`) & Orbital Face Camera:** Opens cleanly with no background blur and adaptive Keyboard/Mouse ↔ Controller prompts. Selecting **Adjust Mouth Position** smoothly moves the camera close to your character's face so you can orbit around the head (`Mouse` / `WASD` / `Right Stick`) and zoom (`Z`/`X` or `LT`/`RT`) while tweaking offsets and rotations live with Left/Right arrows (saved automatically per character).
+- **Live Keyboard/Mouse ↔ Controller HUD & Menu:** Dynamically switches between native-style key caps and directional highlighted D-Pad / controller icons as you play.
+
+## Changelog
+
+### v1.1
+- Expanded full support to **all GTA VI smokeables**: **Cigarettes**, **Macizo Cigar**, **Joint**, and **Driip Vape** (no longer triggers on coffee/food/drinks).
+- Preserved and guaranteed **long-puff item buffs** (Focus / Health / Stamina) on every long drag without auto-discarding.
+- Added **per-item default mouth poses & storage** (including dedicated Driip Vape mouthpiece alignment with no orange ember light).
+- Fixed `ENTITY::ATTACH_ENTITY_TO_ENTITY` angle conversion to radians (`math.rad`) so `Mouth Position` rotation sliders now rotate smoothly in true degrees (`2°` per step).
+- Updated HUD drop prompt across all 15 languages (`DROP FROM MOUTH` / `DESCARTAR DA BOCA`, etc.) to fit all smokeables.
+
+### v1.0
+- Initial release with infinite cigarettes, hands-free mouth mode, orbital face calibration camera, no-blur menu, adaptive KBM/Controller prompts, 15 languages, and universal VISE launcher compatibility.
 
 ---
 
 ## Launcher Compatibility & Installation
 
-Copy `infinite_cigarette.luau` into your VISE `scripts/` directory. No extra dependencies are required (if `scripts/lib/ui_kit*.luau` is present, the full native-style HUD and `End` menu are enabled automatically; if absent, the mod still runs cleanly with native hint fallbacks).
+Copy `scripts/infinite_cigarette.luau` into your VISE `scripts/` directory. No extra dependencies are required (if `scripts/lib/ui_kit*.luau` is present, the full native-style HUD and `End` menu are enabled automatically; if absent, the mod still runs cleanly with native hint fallbacks).
 
 | Launcher / Runner | Compatible? | Where to Install | Notes |
 | :--- | :---: | :--- | :--- |

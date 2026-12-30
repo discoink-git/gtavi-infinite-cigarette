@@ -136,8 +136,8 @@ local I18N: { [string]: LangTable } = {
 	en = {
 		mod_title = "Infinite Cigarette",
 		prompt_put_mouth = "PUT IN MOUTH",
-		prompt_drop_mouth = "DROP CIGARETTE",
-		notify_loaded = "Infinite Cigarette v1.0 active | END: Menu",
+		prompt_drop_mouth = "DROP FROM MOUTH",
+		notify_loaded = "Infinite Cigarette v1.1 active | END: Menu",
 		notify_in_mouth = "Cigarette in mouth — hands free!",
 		notify_discarded = "Mouth cigarette dropped.",
 		notify_no_mouth_cig = "No cigarette in mouth.",
@@ -183,8 +183,8 @@ local I18N: { [string]: LangTable } = {
 	pt = {
 		mod_title = "Cigarro Infinito",
 		prompt_put_mouth = "COLOCAR NA BOCA",
-		prompt_drop_mouth = "DESCARTAR CIGARRO",
-		notify_loaded = "Cigarro Infinito v1.0 ativo | END: Menu",
+		prompt_drop_mouth = "DESCARTAR DA BOCA",
+		notify_loaded = "Cigarro Infinito v1.1 ativo | END: Menu",
 		notify_in_mouth = "Cigarro na boca — mão livre!",
 		notify_discarded = "Cigarro da boca descartado.",
 		notify_no_mouth_cig = "Nenhum cigarro na boca.",
@@ -230,8 +230,8 @@ local I18N: { [string]: LangTable } = {
 	es = {
 		mod_title = "Cigarrillo Infinito",
 		prompt_put_mouth = "PONER EN LA BOCA",
-		prompt_drop_mouth = "TIRAR CIGARRILLO",
-		notify_loaded = "Cigarrillo Infinito v1.0 activo | END: Menú",
+		prompt_drop_mouth = "TIRAR DE LA BOCA",
+		notify_loaded = "Cigarrillo Infinito v1.1 activo | END: Menú",
 		notify_in_mouth = "Cigarrillo en la boca — ¡manos libres!",
 		notify_discarded = "Cigarrillo de la boca tirado.",
 		notify_no_mouth_cig = "No hay cigarrillo en la boca.",
@@ -277,8 +277,8 @@ local I18N: { [string]: LangTable } = {
 	fr = {
 		mod_title = "Cigarette Infinie",
 		prompt_put_mouth = "METTRE EN BOUCHE",
-		prompt_drop_mouth = "JETER LA CIGARETTE",
-		notify_loaded = "Cigarette Infinie v1.0 actif | END : Menu",
+		prompt_drop_mouth = "JETER DE LA BOUCHE",
+		notify_loaded = "Cigarette Infinie v1.1 actif | END : Menu",
 		notify_in_mouth = "Cigarette en bouche — mains libres !",
 		notify_discarded = "Cigarette jetée.",
 		notify_no_mouth_cig = "Aucune cigarette en bouche.",
@@ -324,8 +324,8 @@ local I18N: { [string]: LangTable } = {
 	de = {
 		mod_title = "Unendliche Zigarette",
 		prompt_put_mouth = "IN DEN MUND NEHMEN",
-		prompt_drop_mouth = "ZIGARETTE WEGWERFEN",
-		notify_loaded = "Unendliche Zigarette v1.0 aktiv | END: Menü",
+		prompt_drop_mouth = "AUS MUND WERFEN",
+		notify_loaded = "Unendliche Zigarette v1.1 aktiv | END: Menü",
 		notify_in_mouth = "Zigarette im Mund — Hände frei!",
 		notify_discarded = "Zigarette weggeworfen.",
 		notify_no_mouth_cig = "Keine Zigarette im Mund.",
@@ -371,8 +371,8 @@ local I18N: { [string]: LangTable } = {
 	it = {
 		mod_title = "Sigaretta Infinita",
 		prompt_put_mouth = "METTI IN BOCCA",
-		prompt_drop_mouth = "GETTA SIGARETTA",
-		notify_loaded = "Sigaretta Infinita v1.0 attiva | END: Menu",
+		prompt_drop_mouth = "GETTA DALLA BOCCA",
+		notify_loaded = "Sigaretta Infinita v1.1 attiva | END: Menu",
 		notify_in_mouth = "Sigaretta in bocca — mani libere!",
 		notify_discarded = "Sigaretta gettata.",
 		notify_no_mouth_cig = "Nessuna sigaretta in bocca.",
@@ -418,8 +418,8 @@ local I18N: { [string]: LangTable } = {
 	pl = {
 		mod_title = "Nieskończony Papieros",
 		prompt_put_mouth = "WŁÓŻ DO UST",
-		prompt_drop_mouth = "RZUĆ PAPIEROSA",
-		notify_loaded = "Nieskończony Papieros v1.0 aktywny | END: Menu",
+		prompt_drop_mouth = "WYRZUĆ Z UST",
+		notify_loaded = "Nieskończony Papieros v1.1 aktywny | END: Menu",
 		notify_in_mouth = "Papieros w ustach — wolne ręce!",
 		notify_discarded = "Papieros wyrzucony.",
 		notify_no_mouth_cig = "Brak papierosa w ustach.",
@@ -465,8 +465,8 @@ local I18N: { [string]: LangTable } = {
 	ru = {
 		mod_title = "Бесконечная Сигарета",
 		prompt_put_mouth = "ВЗЯТЬ В ЗУБЫ",
-		prompt_drop_mouth = "БРОСИТЬ СИГАРЕТУ",
-		notify_loaded = "Бесконечная Сигарета v1.0 активна | END: Меню",
+		prompt_drop_mouth = "ВЫБРОСИТЬ ИЗО РТА",
+		notify_loaded = "Бесконечная Сигарета v1.1 активна | END: Меню",
 		notify_in_mouth = "Сигарета в зубах — руки свободны!",
 		notify_discarded = "Сигарета выброшена.",
 		notify_no_mouth_cig = "Во рту нет сигареты.",
@@ -512,8 +512,8 @@ local I18N: { [string]: LangTable } = {
 	ja = {
 		mod_title = "無限タバコ",
 		prompt_put_mouth = "口にくわえる",
-		prompt_drop_mouth = "タバコを捨てる",
-		notify_loaded = "無限タバコ v1.0 有効 | END: メニュー",
+		prompt_drop_mouth = "口から捨てる",
+		notify_loaded = "無限タバコ v1.1 有効 | END: メニュー",
 		notify_in_mouth = "タバコをくわえました — 両手フリー！",
 		notify_discarded = "口のタバコを捨てました。",
 		notify_no_mouth_cig = "口にタバコがありません。",
@@ -559,8 +559,8 @@ local I18N: { [string]: LangTable } = {
 	ko = {
 		mod_title = "무한 담배",
 		prompt_put_mouth = "입에 물기",
-		prompt_drop_mouth = "담배 버리기",
-		notify_loaded = "무한 담배 v1.0 활성화 | END: 메뉴",
+		prompt_drop_mouth = "입에서 버리기",
+		notify_loaded = "무한 담배 v1.1 활성화 | END: 메뉴",
 		notify_in_mouth = "담배를 입에 물었습니다 — 양손 자유!",
 		notify_discarded = "입의 담배를 버렸습니다.",
 		notify_no_mouth_cig = "입에 담배가 없습니다.",
@@ -606,8 +606,8 @@ local I18N: { [string]: LangTable } = {
 	zh_cn = {
 		mod_title = "无限香烟",
 		prompt_put_mouth = "叼在嘴里",
-		prompt_drop_mouth = "丢弃香烟",
-		notify_loaded = "无限香烟 v1.0 已启用 | END: 菜单",
+		prompt_drop_mouth = "吐掉",
+		notify_loaded = "无限香烟 v1.1 已启用 | END: 菜单",
 		notify_in_mouth = "香烟已叼在嘴里 — 解放双手！",
 		notify_discarded = "已丢弃嘴里的香烟。",
 		notify_no_mouth_cig = "嘴里没有香烟。",
@@ -653,8 +653,8 @@ local I18N: { [string]: LangTable } = {
 	zh_tw = {
 		mod_title = "無限香菸",
 		prompt_put_mouth = "叼在嘴裡",
-		prompt_drop_mouth = "丟棄香菸",
-		notify_loaded = "無限香菸 v1.0 已啟用 | END: 選單",
+		prompt_drop_mouth = "吐掉",
+		notify_loaded = "無限香菸 v1.1 已啟用 | END: 選單",
 		notify_in_mouth = "香菸已叼在嘴裡 — 解放雙手！",
 		notify_discarded = "已丟棄嘴裡的香菸。",
 		notify_no_mouth_cig = "嘴裡沒有香菸。",
@@ -700,8 +700,8 @@ local I18N: { [string]: LangTable } = {
 	tr = {
 		mod_title = "Sonsuz Sigara",
 		prompt_put_mouth = "AĞZA AL",
-		prompt_drop_mouth = "SİGARAYI AT",
-		notify_loaded = "Sonsuz Sigara v1.0 aktif | END: Menü",
+		prompt_drop_mouth = "AĞIZDAN AT",
+		notify_loaded = "Sonsuz Sigara v1.1 aktif | END: Menü",
 		notify_in_mouth = "Sigara ağızda — eller serbest!",
 		notify_discarded = "Ağızdaki sigara atıldı.",
 		notify_no_mouth_cig = "Ağızda sigara yok.",
@@ -747,8 +747,8 @@ local I18N: { [string]: LangTable } = {
 	ar = {
 		mod_title = "سيجارة لا نهائية",
 		prompt_put_mouth = "ضع في الفم",
-		prompt_drop_mouth = "ارمِ السيجارة",
-		notify_loaded = "سيجارة لا نهائية v1.0 مفعلة | END: القائمة",
+		prompt_drop_mouth = "ارمِ من الفم",
+		notify_loaded = "سيجارة لا نهائية v1.1 مفعلة | END: القائمة",
 		notify_in_mouth = "السيجارة في الفم — اليد حرة!",
 		notify_discarded = "تم رمي السيجارة.",
 		notify_no_mouth_cig = "لا توجد سيجارة في الفم.",
@@ -794,8 +794,8 @@ local I18N: { [string]: LangTable } = {
 	vi = {
 		mod_title = "Thuốc Lá Vô Hạn",
 		prompt_put_mouth = "NGẬM VÀO MIỆNG",
-		prompt_drop_mouth = "VỨT ĐIẾU THUỐC",
-		notify_loaded = "Thuốc Lá Vô Hạn v1.0 đã bật | END: Menu",
+		prompt_drop_mouth = "VỨT KHỎI MIỆNG",
+		notify_loaded = "Thuốc Lá Vô Hạn v1.1 đã bật | END: Menu",
 		notify_in_mouth = "Đã ngậm thuốc — rảnh tay!",
 		notify_discarded = "Đã vứt điếu thuốc.",
 		notify_no_mouth_cig = "Không có thuốc trên miệng.",
@@ -929,12 +929,91 @@ local SMOKE_PTFX_EFFECTS: { { name: string, scale: number } } = {
 local KEY_CHOICES = { "C", "P", "J", "K", "G", "B", "T", "H" }
 
 local CIGARETTE_ITEM_ID = 0x3C9C3511
+local CIGAR_ITEM_ID = 0x2C9435B6
+local JOINT_ITEM_ID = 0xA1DE5A95
+local VAPE_ITEM_ID = 0xDBECA8C0
+
 local CIGARETTE_PACK_MODEL = "0x8D0D515E6493C977"
 local CIGARETTE_LIT_MODEL = "0x53442208CADE38BC"
 local CIGARETTE_STATE_IDLE = 0xDAB19AE6
 local CIGARETTE_STATE_DROP = 0xF9D1E8D1
 local CIGARETTE_STATE_HOLD_SMOKE_A = 0x2FEA41C9
 local CIGARETTE_STATE_HOLD_SMOKE_B = 0x4CD59202
+
+type SmokeableDef = {
+	kind: string, -- "cigarette" | "cigar" | "joint" | "vape"
+	name: string,
+	has_ember: boolean,
+	pack_models: { [string]: boolean },
+	idle_states: { [number]: boolean },
+	drop_states: { [number]: boolean },
+	hold_states: { [number]: boolean },
+	default_idle: number,
+	-- Buff fallback proporcional (usado somente se o motor nativo não aplicar buff na 2ª+ tragada longa)
+	fallback_focus_pct: number,
+	fallback_health: number,
+	fallback_stamina: number,
+}
+
+local SMOKEABLES: { [number]: SmokeableDef } = {
+	[CIGARETTE_ITEM_ID] = {
+		kind = "cigarette",
+		name = "Cigarette",
+		has_ember = true,
+		pack_models = { [CIGARETTE_PACK_MODEL] = true },
+		idle_states = { [0xDAB19AE6] = true },
+		drop_states = { [0xF9D1E8D1] = true },
+		hold_states = { [0x2FEA41C9] = true, [0x4CD59202] = true },
+		default_idle = 0xDAB19AE6,
+		fallback_focus_pct = 0.20,
+		fallback_health = 0,
+		fallback_stamina = 0,
+	},
+	[CIGAR_ITEM_ID] = {
+		kind = "cigar",
+		name = "Macizo Cigar",
+		has_ember = true,
+		pack_models = {},
+		idle_states = { [0xB2B2B088] = true, [0xDAB19AE6] = true },
+		drop_states = { [0x64243385] = true, [0xF9D1E8D1] = true },
+		hold_states = { [0x14FA30D8] = true, [0x2FEA41C9] = true, [0x4CD59202] = true },
+		default_idle = 0xB2B2B088,
+		fallback_focus_pct = 0.35,
+		fallback_health = 0,
+		fallback_stamina = 0,
+	},
+	[VAPE_ITEM_ID] = {
+		kind = "vape",
+		name = "Driip Vape",
+		has_ember = false,
+		pack_models = {},
+		idle_states = { [0xC52A996F] = true },
+		drop_states = { [0x1B4BF15C] = true },
+		hold_states = { [0xDA31FED8] = true },
+		default_idle = 0xC52A996F,
+		fallback_focus_pct = 0.15,
+		fallback_health = 0,
+		fallback_stamina = 25.0,
+	},
+	[JOINT_ITEM_ID] = {
+		kind = "joint",
+		name = "Joint",
+		has_ember = true,
+		pack_models = {},
+		idle_states = { [0xDAB19AE6] = true, [0xB2B2B088] = true },
+		drop_states = { [0xF9D1E8D1] = true, [0x64243385] = true },
+		hold_states = { [0x2FEA41C9] = true, [0x4CD59202] = true, [0x14FA30D8] = true },
+		default_idle = 0xDAB19AE6,
+		fallback_focus_pct = 0.25,
+		fallback_health = 15,
+		fallback_stamina = 20.0,
+	},
+}
+
+-- Aprendizado dinâmico em runtime de estados extras (útil para Joint ou novos fumáveis)
+local dynamic_idle_states: { [number]: number } = {}
+local dynamic_hold_states: { [number]: { [number]: boolean } } = {}
+local dynamic_drop_states: { [number]: { [number]: boolean } } = {}
 
 -- Teclas e botões vigiados para detecção automática ao vivo de Teclado/Mouse vs Controle
 local KBM_DETECT_KEYS: { string } = {
@@ -979,10 +1058,50 @@ local DEFAULT_POSE: MouthPose = {
 	oy = 0.104,
 	oz = 0.012,
 	rx = 0.0,
-	ry = -95.0,
-	rz = 10.0,
+	ry = -43.0,
+	rz = -147.0,
 	rot_order = 2,
 }
+
+local DEFAULT_POSES_BY_KIND: { [string]: MouthPose } = {
+	cigarette = DEFAULT_POSE,
+	cigar = {
+		bone_name = "SKEL_Head",
+		ox = -0.026,
+		oy = 0.106,
+		oz = 0.012,
+		rx = 0.0,
+		ry = -43.0,
+		rz = -147.0,
+		rot_order = 2,
+	},
+	joint = {
+		bone_name = "SKEL_Head",
+		ox = -0.026,
+		oy = 0.104,
+		oz = 0.012,
+		rx = 0.0,
+		ry = -43.0,
+		rz = -147.0,
+		rot_order = 2,
+	},
+	vape = {
+		bone_name = "SKEL_Head",
+		ox = -0.036,
+		oy = 0.172,
+		oz = 0.006,
+		rx = 90.0,
+		ry = 0.0,
+		rz = 8.0,
+		rot_order = 2,
+	},
+}
+
+local function get_default_pose(kind: string?): MouthPose
+	local k = kind or "cigarette"
+	local base = DEFAULT_POSES_BY_KIND[k] or DEFAULT_POSE
+	return table.clone(base)
+end
 
 local cfg: SavedConfig = {
 	enabled = true,
@@ -992,14 +1111,18 @@ local cfg: SavedConfig = {
 	key_index = 1, -- "C"
 	pad_index = 1, -- D-Pad Esquerda
 	debug_log = false,
-	any_non_phone_item = true,
+	any_non_phone_item = false,
 	known_cig_items = {
-		["0x3C9C3511"] = true,
+		["0x3C9C3511"] = true, -- Cigarettes
+		["0x2C9435B6"] = true, -- Macizo Cigar
+		["0xA1DE5A95"] = true, -- Joint
+		["0xDBECA8C0"] = true, -- Driip Vape
 	},
 }
 
 local pose: MouthPose = table.clone(DEFAULT_POSE)
 local pose_ped_model: string = ""
+local pose_item_kind: string = "cigarette"
 
 -- Estado runtime
 local mode = MODE_IDLE
@@ -1008,6 +1131,7 @@ local active_input_device: "kbm" | "pad" = "kbm"
 
 type CigSession = {
 	item_id: number,
+	item_kind: string,
 	prop_model: string,
 	variant: number,
 	last_state: number,
@@ -1016,10 +1140,12 @@ type CigSession = {
 	last_use_limit: number,
 	last_item_count: number,
 	active_since: number,
+	state_entered_s: number,
 }
 
 local session: CigSession? = nil
 local mouth_prop: string? = nil
+local mouth_item_kind: string = "cigarette"
 local mouth_bone_idx: number = -1
 local mouth_ptfx_handle: number = 0
 local mouth_ptfx_asset: string? = nil
@@ -1042,11 +1168,32 @@ local available_bones: { { name: string, idx: number } } = {}
 local active_bone_choice = 1
 local logged_item_info_key = ""
 local manual_drop_until_s = 0.0
-local continuous_puff_refills = 0
-local last_hold_smoke_state = 0
 local last_auto_drop_block_s = 0.0
 local cig_lit_ready = false
 local prev_non_drop_state = 0
+
+-- Telemetria de tragada longa e garantia de buff por tragada longa
+type BuffDelta = { sa: number, hp: number, stam: number }
+type PendingBuffCheck = {
+	due_s: number,
+	item_id: number,
+	sa0: number,
+	hp0: number,
+	stam0: number,
+	puff_dur: number,
+	puff_uses: number,
+}
+local puff_active = false
+local puff_start_s = 0.0
+local puff_start_uses = 0
+local puff_max_uses = 0
+local puff_start_sa = 0.0
+local puff_start_hp = 0
+local puff_start_stam = 0.0
+local hit_limit_at_s = 0.0
+local sa_max_seen = 0.0
+local pending_buff_check: PendingBuffCheck? = nil
+local learned_item_buffs: { [number]: BuffDelta } = {}
 
 local main_menu: any = nil
 local pose_menu: any = nil
@@ -1144,7 +1291,7 @@ end
 -- Persistência (vise.storage)
 -- ============================================================================
 
-local STORAGE_CFG_KEY = "infinite_cigarette_cfg_v3"
+local STORAGE_CFG_KEY = "infinite_cigarette_cfg_v4"
 
 local function save_config()
 	if not (vise and vise.storage and vise.storage.set) then
@@ -1158,7 +1305,6 @@ local function save_config()
 		key_index = cfg.key_index,
 		pad_index = cfg.pad_index,
 		debug_log = cfg.debug_log,
-		any_non_phone_item = cfg.any_non_phone_item,
 		known_cig_items = cfg.known_cig_items,
 	})
 end
@@ -1168,6 +1314,10 @@ local function load_config()
 		return
 	end
 	local ok, data = pcall(vise.storage.get, STORAGE_CFG_KEY)
+	if not ok or type(data) ~= "table" then
+		-- Migra preferências básicas da v3 se existirem (sem migrar any_non_phone_item=true)
+		ok, data = pcall(vise.storage.get, "infinite_cigarette_cfg_v3")
+	end
 	if not ok or type(data) ~= "table" then
 		return
 	end
@@ -1192,23 +1342,26 @@ local function load_config()
 	if type(data.debug_log) == "boolean" then
 		cfg.debug_log = data.debug_log
 	end
-	if type(data.any_non_phone_item) == "boolean" then
-		cfg.any_non_phone_item = data.any_non_phone_item
-	end
-	if type(data.known_cig_items) == "table" then
-		cfg.known_cig_items = data.known_cig_items
-	end
+	-- Garante que todos os 4 fumáveis oficiais estejam sempre habilitados
+	cfg.any_non_phone_item = false
+	cfg.known_cig_items["0x3C9C3511"] = true
+	cfg.known_cig_items["0x2C9435B6"] = true
+	cfg.known_cig_items["0xA1DE5A95"] = true
+	cfg.known_cig_items["0xDBECA8C0"] = true
 end
 
-local function pose_storage_key(ped_model: string): string
-	return "infinite_cigarette_pose_v2_" .. ped_model
+local function pose_storage_key(ped_model: string, item_kind: string): string
+	if item_kind == "" or item_kind == "cigarette" then
+		return "infinite_cigarette_pose_v3_" .. ped_model
+	end
+	return "infinite_cigarette_pose_v3_" .. ped_model .. "_" .. item_kind
 end
 
 local function save_pose()
 	if pose_ped_model == "" or not (vise and vise.storage and vise.storage.set) then
 		return
 	end
-	pcall(vise.storage.set, pose_storage_key(pose_ped_model), {
+	pcall(vise.storage.set, pose_storage_key(pose_ped_model, pose_item_kind), {
 		bone_name = pose.bone_name,
 		ox = pose.ox,
 		oy = pose.oy,
@@ -1218,18 +1371,24 @@ local function save_pose()
 		rz = pose.rz,
 		rot_order = pose.rot_order,
 	})
+	log_info(string.format(
+		"Pose salva (%s): ox=%.3f oy=%.3f oz=%.3f rx=%.0f ry=%.0f rz=%.0f bone=%s",
+		pose_item_kind, pose.ox, pose.oy, pose.oz, pose.rx, pose.ry, pose.rz, pose.bone_name
+	))
 end
 
-local function load_pose_for_model(ped_model: string)
-	if ped_model == "" or ped_model == pose_ped_model then
+local function load_pose_for_model(ped_model: string, item_kind: string?)
+	local kind = item_kind or pose_item_kind or "cigarette"
+	if ped_model == "" or (ped_model == pose_ped_model and kind == pose_item_kind) then
 		return
 	end
 	pose_ped_model = ped_model
-	pose = table.clone(DEFAULT_POSE)
+	pose_item_kind = kind
+	pose = get_default_pose(kind)
 	if not (vise and vise.storage and vise.storage.get) then
 		return
 	end
-	local ok, data = pcall(vise.storage.get, pose_storage_key(ped_model))
+	local ok, data = pcall(vise.storage.get, pose_storage_key(ped_model, kind))
 	if ok and type(data) == "table" then
 		if type(data.bone_name) == "string" then
 			pose.bone_name = data.bone_name
@@ -1255,7 +1414,7 @@ local function load_pose_for_model(ped_model: string)
 		if type(data.rot_order) == "number" then
 			pose.rot_order = math.clamp(math.floor(data.rot_order), 0, 5)
 		end
-		log_dbg("Pose carregada para ped " .. ped_model .. " bone=" .. pose.bone_name)
+		log_dbg("Pose carregada para ped " .. ped_model .. " (" .. kind .. ") bone=" .. pose.bone_name)
 	end
 end
 
@@ -1491,15 +1650,85 @@ local function read_interaction_telemetry(ped: string, prop: string?): (number, 
 	return item_id, state_hash, variant, item_count, use_count, use_limit, use_ratio
 end
 
+local function get_smokeable_def(item_id: number): SmokeableDef?
+	return SMOKEABLES[item_id]
+end
+
+local function is_pack_model(item_id: number, prop_model: string): boolean
+	if prop_model == "" then
+		return false
+	end
+	if prop_model == CIGARETTE_PACK_MODEL then
+		return true
+	end
+	local def = SMOKEABLES[item_id]
+	return def ~= nil and def.pack_models[prop_model] == true
+end
+
+local function is_idle_state_for(item_id: number, st: number): boolean
+	if st == 0 then
+		return false
+	end
+	local def = SMOKEABLES[item_id]
+	if def ~= nil and def.idle_states[st] == true then
+		return true
+	end
+	return dynamic_idle_states[item_id] == st
+end
+
+local function is_drop_state_for(item_id: number, st: number): boolean
+	if st == 0 then
+		return false
+	end
+	local def = SMOKEABLES[item_id]
+	if def ~= nil and def.drop_states[st] == true then
+		return true
+	end
+	local dmap = dynamic_drop_states[item_id]
+	return dmap ~= nil and dmap[st] == true
+end
+
+local function is_hold_smoke_state_for(item_id: number, st: number): boolean
+	if st == 0 then
+		return false
+	end
+	local def = SMOKEABLES[item_id]
+	if def ~= nil and def.hold_states[st] == true then
+		return true
+	end
+	local hmap = dynamic_hold_states[item_id]
+	return hmap ~= nil and hmap[st] == true
+end
+
+local function get_idle_state_for(item_id: number): number
+	if dynamic_idle_states[item_id] ~= nil and dynamic_idle_states[item_id] ~= 0 then
+		return dynamic_idle_states[item_id]
+	end
+	local def = SMOKEABLES[item_id]
+	if def ~= nil then
+		return def.default_idle
+	end
+	return CIGARETTE_STATE_IDLE
+end
+
 local function is_cigarette_session(ped: string, prop: string?, item_id: number): boolean
 	if is_phone_entity(ped, prop) then
 		return false
 	end
-	if item_id ~= 0 and cfg.known_cig_items[hex32(item_id)] == true then
-		return true
+	if item_id ~= 0 then
+		if SMOKEABLES[item_id] ~= nil or cfg.known_cig_items[hex32(item_id)] == true then
+			return true
+		end
 	end
-	if cfg.any_non_phone_item then
-		return prop ~= nil or item_id ~= 0
+	-- Caso transitório: logo ao abrir o maço de cigarro antes de item_id popular
+	if item_id == 0 and prop ~= nil then
+		local m = get_entity_model64(prop)
+		if m == CIGARETTE_PACK_MODEL or m == CIGARETTE_LIT_MODEL
+			or m == "0x062C98419A15F437" -- Driip Vape
+			or m == "0xC3FD797A0FA6A16C" -- Macizo Cigar
+		then
+			return true
+		end
 	end
 	return false
 end
@@ -1517,7 +1746,7 @@ local function stop_mouth_ptfx()
 end
 
 local function draw_mouth_ember_light(ped: string, prop: string, dt: number)
-	if cfg.mouth_smoke_mode == 3 then
+	if cfg.mouth_smoke_mode == 3 or mouth_item_kind == "vape" then
 		return
 	end
 	local ok_p, px, py, pz = ncall("ENTITY::GET_ENTITY_COORDS", "h,b->v3", prop, true)
@@ -1663,6 +1892,7 @@ local function attach_prop_to_mouth(ped: string, prop: string): boolean
 	ncall("ENTITY::SET_ENTITY_COLLISION", "h,b,b,b->", prop, false, false, false)
 	ncall("ENTITY::DETACH_ENTITY", "h,b,b->", prop, false, false)
 
+	-- GTA VI 1.0.2.1 ENTITY::ATTACH_ENTITY_TO_ENTITY recebe ângulos em RADIANOS (ZXY)
 	local ok = ncall(
 		"ENTITY::ATTACH_ENTITY_TO_ENTITY",
 		"h,h,i32,v3,v3,b,b,b,b,i32->",
@@ -1670,7 +1900,7 @@ local function attach_prop_to_mouth(ped: string, prop: string): boolean
 		ped,
 		bone_idx,
 		pose.ox, pose.oy, pose.oz,
-		pose.rx, pose.ry, pose.rz,
+		math.rad(pose.rx), math.rad(pose.ry), math.rad(pose.rz),
 		false, false, false, false,
 		pose.rot_order
 	)
@@ -1711,6 +1941,11 @@ local function start_put_in_mouth(ped: string)
 		return
 	end
 	local s = session :: CigSession
+	mouth_item_kind = s.item_kind
+	local pmodel_now = get_entity_model64(ped)
+	if pmodel_now ~= "" then
+		load_pose_for_model(pmodel_now, mouth_item_kind)
+	end
 	if s.item_id ~= 0 then
 		cfg.known_cig_items[hex32(s.item_id)] = true
 		save_config()
@@ -1879,7 +2114,140 @@ local function cleanup_discarded_butts(force_all: boolean)
 end
 
 -- ============================================================================
--- Manutenção de Duração Infinita (1º e 2º cigarro + tragada contínua)
+-- Leitura e garantia de Buff por tragada longa (Focus / Health / Stamina)
+-- ============================================================================
+
+local function read_player_buff_stats(ped: string): (number, number, number)
+	local sa = 0.0
+	local ok_sa, v_sa = ncall("PLAYER::_GET_PLAYER_SPECIAL_ABILITY_METER", "h,i32->f32", ped, 0)
+	if ok_sa and type(v_sa) == "number" and v_sa == v_sa then
+		sa = v_sa
+		if sa > sa_max_seen then
+			sa_max_seen = sa
+		end
+	end
+
+	local hp = 0
+	local ok_hp, v_hp = ncall("ENTITY::GET_ENTITY_HEALTH", "h->i32", ped)
+	if ok_hp and type(v_hp) == "number" then
+		hp = v_hp
+	end
+
+	local stam = 0.0
+	local ok_st, v_st = ncall("PED::_GET_PED_STAMINA", "h->f32", ped)
+	if ok_st and type(v_st) == "number" and v_st == v_st then
+		stam = v_st
+	end
+
+	return sa, hp, stam
+end
+
+local function apply_smokeable_buff_fallback(ped: string, item_id: number, sa_now: number, hp_now: number)
+	local learned = learned_item_buffs[item_id]
+	if learned ~= nil then
+		if learned.sa > 0.005 then
+			ncall("PLAYER::_CHANGE_PED_SPECIAL_ABILITY_METER", "h,i32,f32,b,b->", ped, 0, learned.sa, true, false)
+		end
+		if learned.hp >= 1 then
+			local ok_m, max_hp = ncall("ENTITY::GET_ENTITY_MAX_HEALTH", "h,b->i32", ped, false)
+			local cap = if ok_m and type(max_hp) == "number" and max_hp > 0 then max_hp else 200
+			if hp_now > 0 and hp_now < cap then
+				local new_hp = math.min(cap, math.floor(hp_now + learned.hp))
+				ncall("ENTITY::SET_ENTITY_HEALTH", "h,i32,u64,u64,b,b->", ped, new_hp, "0x0000000000000000", "0x0000000000000000", false, false)
+			end
+		end
+		if learned.stam > 0.5 then
+			ncall("PED::CHANGE_PED_STAMINA", "h,f32->b", ped, learned.stam)
+		end
+		log_dbg(string.format(
+			"Buff nativo reaplicado na tragada longa (item=%s): +Focus=%.3f +HP=%d +Stam=%.1f",
+			hex32(item_id), learned.sa, learned.hp, learned.stam
+		))
+		return
+	end
+
+	local def = get_smokeable_def(item_id)
+	if def == nil then
+		return
+	end
+
+	-- Detecta automaticamente a escala do medidor de Focus (0..1 normalizado vs 0..25+ do GTA VI)
+	local scale = if sa_max_seen > 1.5 or sa_now > 1.5 then math.max(25.0, sa_max_seen) elseif sa_max_seen > 0.001 then 1.0 else 25.0
+	local delta_sa = def.fallback_focus_pct * scale
+	if delta_sa > 0 then
+		ncall("PLAYER::_CHANGE_PED_SPECIAL_ABILITY_METER", "h,i32,f32,b,b->", ped, 0, delta_sa, true, false)
+	end
+	if def.fallback_health > 0 then
+		local ok_m, max_hp = ncall("ENTITY::GET_ENTITY_MAX_HEALTH", "h,b->i32", ped, false)
+		local cap = if ok_m and type(max_hp) == "number" and max_hp > 0 then max_hp else 200
+		if hp_now > 0 and hp_now < cap then
+			local new_hp = math.min(cap, math.floor(hp_now + def.fallback_health))
+			ncall("ENTITY::SET_ENTITY_HEALTH", "h,i32,u64,u64,b,b->", ped, new_hp, "0x0000000000000000", "0x0000000000000000", false, false)
+		end
+	end
+	if def.fallback_stamina > 0 then
+		ncall("PED::CHANGE_PED_STAMINA", "h,f32->b", ped, def.fallback_stamina)
+	end
+	log_dbg(string.format(
+		"Buff de tragada longa aplicado (%s): +Focus=%.3f (scale=%.0f) +HP=%d +Stam=%.1f",
+		def.name, delta_sa, scale, def.fallback_health, def.fallback_stamina
+	))
+end
+
+local function schedule_long_puff_buff_check(item_id: number)
+	if not puff_active then
+		return
+	end
+	local dur = elapsed_s - puff_start_s
+	local uses_gained = puff_max_uses - puff_start_uses
+	if dur >= 1.15 or uses_gained >= 2 then
+		pending_buff_check = {
+			due_s = elapsed_s + 0.28,
+			item_id = item_id,
+			sa0 = puff_start_sa,
+			hp0 = puff_start_hp,
+			stam0 = puff_start_stam,
+			puff_dur = dur,
+			puff_uses = uses_gained,
+		}
+	end
+	puff_active = false
+	hit_limit_at_s = 0.0
+end
+
+local function tick_pending_buff_check(ped: string)
+	local chk = pending_buff_check
+	if chk == nil or elapsed_s < chk.due_s then
+		return
+	end
+	pending_buff_check = nil
+
+	local sa1, hp1, stam1 = read_player_buff_stats(ped)
+	local d_sa = sa1 - chk.sa0
+	local d_hp = hp1 - chk.hp0
+	local d_st = stam1 - chk.stam0
+
+	log_dbg(string.format(
+		"Verificação de buff pós-tragada longa (item=%s, dur=%.2fs, uses=+%d): Focus %.3f->%.3f (d=%.3f) | HP %d->%d | Stam %.1f->%.1f",
+		hex32(chk.item_id), chk.puff_dur, chk.puff_uses, chk.sa0, sa1, d_sa, chk.hp0, hp1, chk.stam0, stam1
+	))
+
+	-- Se o jogo já concedeu buff nativamente nessa tragada longa, apenas aprende o delta exato e não duplica!
+	if d_sa > 0.01 or d_hp >= 2 or d_st > 1.0 then
+		learned_item_buffs[chk.item_id] = {
+			sa = math.max(0.0, d_sa),
+			hp = math.max(0, d_hp),
+			stam = math.max(0.0, d_st),
+		}
+		return
+	end
+
+	-- O motor nativo não concedeu o buff nesta tragada longa (ex.: 2ª+ tragada longa no mesmo item) -> reaplica!
+	apply_smokeable_buff_fallback(ped, chk.item_id, sa1, hp1)
+end
+
+-- ============================================================================
+-- Manutenção de Duração Infinita (todos os fumáveis + preservação do buff!)
 -- ============================================================================
 
 local function is_manual_drop_down(): boolean
@@ -1907,8 +2275,12 @@ local function is_manual_drop_down(): boolean
 	return false
 end
 
-local function is_hold_smoke_state(st: number): boolean
-	return st == CIGARETTE_STATE_HOLD_SMOKE_A or st == CIGARETTE_STATE_HOLD_SMOKE_B
+local function reset_smokeable_to_idle(ped: string, item_id: number, reason: string)
+	local idle_st = get_idle_state_for(item_id)
+	ncall("TASK::_OVERRIDE_PED_ITEM_INTERACTION_ITEM_AMOUNT", "h,i32->", ped, 1)
+	ncall("TASK::_REQUEST_TASK_INTERACTION_STATE_TRANSITION", "h,u32,b->b", ped, idle_st, true)
+	ncall("TASK::_SET_ITEM_INTERACTION_STATE", "h,u32,f32->", ped, idle_st, -1.0)
+	log_dbg(string.format("Retorno suave para IDLE (%s) | item=%s -> state=%s", reason, hex32(item_id), hex32(idle_st)))
 end
 
 local function maintain_infinite_cigarette(ped: string, prop: string?, s: CigSession)
@@ -1920,65 +2292,102 @@ local function maintain_infinite_cigarette(ped: string, prop: string?, s: CigSes
 		manual_drop_until_s = elapsed_s + 2.0
 	end
 
+	local item_id = s.item_id
 	local st = s.last_state
-	if st ~= 0 and st ~= CIGARETTE_STATE_DROP then
+	local is_drop = is_drop_state_for(item_id, st)
+	local is_idle = is_idle_state_for(item_id, st)
+	local is_hold = is_hold_smoke_state_for(item_id, st)
+
+	if st ~= 0 and not is_drop then
 		prev_non_drop_state = st
 	end
 
-	-- Bloqueia descarte automático apenas quando veio direto de tragada contínua sem DROP manual
-	if st == CIGARETTE_STATE_DROP then
-		if is_hold_smoke_state(prev_non_drop_state) and elapsed_s > manual_drop_until_s and (elapsed_s - last_auto_drop_block_s) >= 0.10 then
-			last_auto_drop_block_s = elapsed_s
-			ncall("TASK::_OVERRIDE_PED_ITEM_INTERACTION_ITEM_AMOUNT", "h,i32->", ped, 1)
-			ncall("TASK::_REQUEST_TASK_INTERACTION_STATE_TRANSITION", "h,u32,b->b", ped, CIGARETTE_STATE_IDLE, true)
-			ncall("TASK::_SET_ITEM_INTERACTION_STATE", "h,u32,f32->", ped, CIGARETTE_STATE_IDLE, -1.0)
-			continuous_puff_refills = 0
-			log_dbg("Descarte automático pós-tragada longa interceptado -> IDLE!")
+	-- 1. Bloqueia descarte automático pós-tragada longa (preserva DROP manual!)
+	if is_drop then
+		if elapsed_s > manual_drop_until_s and (elapsed_s - last_auto_drop_block_s) >= 0.10 then
+			local came_from_puff = puff_active
+				or is_hold_smoke_state_for(item_id, prev_non_drop_state)
+				or (s.last_use_limit > 1 and s.last_use_count >= s.last_use_limit)
+			if came_from_puff then
+				last_auto_drop_block_s = elapsed_s
+				schedule_long_puff_buff_check(item_id)
+				reset_smokeable_to_idle(ped, item_id, "auto-drop pós-tragada interceptado")
+			end
+		else
+			puff_active = false
+			hit_limit_at_s = 0.0
 		end
 		return
 	end
 
 	if st == 0 then
-		continuous_puff_refills = 0
+		puff_active = false
+		hit_limit_at_s = 0.0
 		return
 	end
 
-	if not is_hold_smoke_state(st) then
-		continuous_puff_refills = 0
-		last_hold_smoke_state = 0
-	elseif st ~= last_hold_smoke_state then
-		last_hold_smoke_state = st
-		continuous_puff_refills = 0
-	end
+	-- 2. Início/progresso natural de tragada (NÃO reseta 2->1 no meio da tragada para deixar o buff nativo disparar!)
+	if is_hold then
+		if not puff_active then
+			local sa0, hp0, stam0 = read_player_buff_stats(ped)
+			puff_active = true
+			puff_start_s = elapsed_s
+			puff_start_uses = math.max(0, s.last_use_count)
+			puff_max_uses = puff_start_uses
+			puff_start_sa = sa0
+			puff_start_hp = hp0
+			puff_start_stam = stam0
+			hit_limit_at_s = 0.0
+		elseif s.last_use_count > puff_max_uses then
+			puff_max_uses = s.last_use_count
+		end
 
-	if (elapsed_s - last_keepalive_s) < 0.05 then
-		return
-	end
-
-	if s.last_use_limit <= 1 or s.last_use_count < 2 then
-		return
-	end
-
-	last_keepalive_s = elapsed_s
-
-	local before_uc = s.last_use_count
-	local ok = ncall("TASK::_OVERRIDE_PED_ITEM_INTERACTION_ITEM_AMOUNT", "h,i32->", ped, 1)
-	if ok then
-		local _, _, _, after_cnt, after_uc, after_ul, after_ur = read_interaction_telemetry(ped, prop)
-		log_dbg(string.format(
-			"Recarga infinita (%d -> 1, state=%s): item_count=%d | use_count: %d -> %d / %d (ratio=%.3f)",
-			before_uc, hex32(st), after_cnt, before_uc, after_uc, after_ul, after_ur
-		))
-
-		if is_hold_smoke_state(st) then
-			continuous_puff_refills += 1
-			if continuous_puff_refills >= 5 then
-				continuous_puff_refills = 0
-				ncall("TASK::_REQUEST_TASK_INTERACTION_STATE_TRANSITION", "h,u32,b->b", ped, CIGARETTE_STATE_IDLE, true)
-				ncall("TASK::_SET_ITEM_INTERACTION_STATE", "h,u32,f32->", ped, CIGARETTE_STATE_IDLE, -1.0)
-				log_dbg("Ciclo longo de tragada renovado suavemente (IDLE)!")
+		-- Deixa use_count subir naturalmente durante a tragada longa; protege apenas ao atingir o limite!
+		if s.last_use_limit > 1 then
+			local def = get_smokeable_def(item_id)
+			local has_known_drop = (def ~= nil and next(def.drop_states) ~= nil)
+			local limit_guard = if has_known_drop then s.last_use_limit else math.max(2, s.last_use_limit - 1)
+			if s.last_use_count >= limit_guard then
+				if hit_limit_at_s == 0.0 then
+					hit_limit_at_s = elapsed_s
+				elseif (elapsed_s - hit_limit_at_s) >= 0.16 then
+					schedule_long_puff_buff_check(item_id)
+					reset_smokeable_to_idle(ped, item_id, "fim de tragada longa no limite")
+				end
+			else
+				hit_limit_at_s = 0.0
 			end
 		end
+		return
+	end
+
+	-- 3. Ao voltar para IDLE depois de qualquer tragada (curta ou longa):
+	--    verifica o buff da tragada longa e recarrega suavemente use_count -> 1!
+	if is_idle then
+		if puff_active then
+			schedule_long_puff_buff_check(item_id)
+		end
+		if (elapsed_s - last_keepalive_s) >= 0.08 and s.last_use_limit > 1 and s.last_use_count >= 2 then
+			last_keepalive_s = elapsed_s
+			local before_uc = s.last_use_count
+			local ok = ncall("TASK::_OVERRIDE_PED_ITEM_INTERACTION_ITEM_AMOUNT", "h,i32->", ped, 1)
+			if ok then
+				log_dbg(string.format(
+					"Recarga infinita em IDLE (%d -> 1 / %d, item=%s, state=%s)",
+					before_uc, s.last_use_limit, hex32(item_id), hex32(st)
+				))
+			end
+		end
+		return
+	end
+
+	-- 4. Estados intermediários (exalação / transição): atualiza máximo de uses e protege caso chegue no limite
+	if puff_active and s.last_use_count > puff_max_uses then
+		puff_max_uses = s.last_use_count
+	end
+	if (elapsed_s - last_keepalive_s) >= 0.08 and s.last_use_limit > 1 and s.last_use_count >= s.last_use_limit then
+		last_keepalive_s = elapsed_s
+		ncall("TASK::_OVERRIDE_PED_ITEM_INTERACTION_ITEM_AMOUNT", "h,i32->", ped, 1)
 	end
 end
 
@@ -2451,10 +2860,10 @@ local function is_hand_ready_for_mouth(): boolean
 		return false
 	end
 	local s = session :: CigSession
-	if s.last_state == 0 or s.last_state == CIGARETTE_STATE_DROP then
+	if s.last_state == 0 or is_drop_state_for(s.item_id, s.last_state) then
 		return false
 	end
-	if s.prop_model == CIGARETTE_PACK_MODEL then
+	if is_pack_model(s.item_id, s.prop_model) then
 		return false
 	end
 	return true
@@ -2563,7 +2972,7 @@ local function rebuild_menus()
 			UI.notify(string.format(L().notify_bone_fmt, chosen.name, chosen.idx))
 		end),
 		UI.action(t.pose_reset, function()
-			pose = table.clone(DEFAULT_POSE)
+			pose = get_default_pose(pose_item_kind)
 			save_pose()
 			reattach_mouth_prop_live()
 			if pose_menu ~= nil and type(pose_menu.set_value) == "function" then
@@ -2680,17 +3089,22 @@ local function update_hand_cigarette(ped: string): boolean
 		if mode == MODE_HAND then
 			local s = session
 			log_info(string.format(
-				"Interação encerrada/descartada nativamente (ultimo state=%s, duracao=%.1fs).",
+				"Interação encerrada/descartada nativamente (item=%s, ultimo state=%s, duracao=%.1fs).",
+				if s ~= nil then hex32(s.item_id) else "0x0",
 				if s ~= nil then hex32(s.last_state) else "0x0",
 				if s ~= nil then (elapsed_s - s.active_since) else 0.0
 			))
 			mode = MODE_IDLE
 			session = nil
 			cig_lit_ready = false
+			puff_active = false
+			hit_limit_at_s = 0.0
 			prev_non_drop_state = 0
 			logged_item_info_key = ""
 		elseif session ~= nil and mode == MODE_MOUTH then
 			cig_lit_ready = false
+			puff_active = false
+			hit_limit_at_s = 0.0
 			prev_non_drop_state = 0
 			logged_item_info_key = ""
 		end
@@ -2703,15 +3117,20 @@ local function update_hand_cigarette(ped: string): boolean
 	if not is_cigarette_session(ped, prop, item_id) then
 		if mode == MODE_HAND then
 			mode = MODE_IDLE
+			cig_lit_ready = false
+			puff_active = false
 		end
 		return false
 	end
 
 	local prop_model = if prop ~= nil then get_entity_model64(prop) else ""
+	local def = get_smokeable_def(item_id)
+	local item_kind = if def ~= nil then def.kind else "cigarette"
 
 	if session == nil then
 		session = {
 			item_id = item_id,
+			item_kind = item_kind,
 			prop_model = prop_model,
 			variant = variant,
 			last_state = st_hash,
@@ -2720,6 +3139,7 @@ local function update_hand_cigarette(ped: string): boolean
 			last_use_limit = use_lim,
 			last_item_count = item_cnt,
 			active_since = elapsed_s,
+			state_entered_s = elapsed_s,
 		}
 	end
 
@@ -2727,10 +3147,14 @@ local function update_hand_cigarette(ped: string): boolean
 	if mode == MODE_IDLE then
 		mode = MODE_HAND
 		cig_lit_ready = false
+		puff_active = false
+		hit_limit_at_s = 0.0
 		last_keepalive_s = 0.0
 		s.active_since = elapsed_s
+		s.state_entered_s = elapsed_s
 		log_info(string.format(
-			"Interação detectada! item_id=%s prop_model=%s state=%s variant=%s hand=%s count=%d uses=%d/%d (%.2f)",
+			"Fumável detectado! (%s) item_id=%s prop_model=%s state=%s variant=%s hand=%s count=%d uses=%d/%d (%.2f)",
+			if def ~= nil then def.name else "Smokeable",
 			hex32(item_id), if prop_model ~= "" then prop_model else "none", hex32(st_hash), hex32(variant),
 			hand_where, item_cnt, use_cnt, use_lim, use_rat
 		))
@@ -2738,6 +3162,9 @@ local function update_hand_cigarette(ped: string): boolean
 
 	if item_id ~= 0 then
 		s.item_id = item_id
+		if def ~= nil then
+			s.item_kind = def.kind
+		end
 	end
 	if prop_model ~= "" then
 		s.prop_model = prop_model
@@ -2747,13 +3174,44 @@ local function update_hand_cigarette(ped: string): boolean
 	end
 	s.last_hand = hand_where
 
+	local prev_st = s.last_state
+	local prev_uc = s.last_use_count
+	if st_hash ~= prev_st then
+		s.state_entered_s = elapsed_s
+	end
+
+	-- Aprendizado dinâmico apenas para fumáveis sem estados completos mapeados (ex.: Joint)
+	if (def == nil or s.item_id == JOINT_ITEM_ID) and s.item_id ~= 0 and st_hash ~= 0 and use_lim > 1 and not is_pack_model(s.item_id, s.prop_model) then
+		if prev_uc >= 1 and use_cnt > prev_uc and not is_idle_state_for(s.item_id, st_hash) and not is_drop_state_for(s.item_id, st_hash) then
+			if not is_hold_smoke_state_for(s.item_id, st_hash) then
+				local hmap = dynamic_hold_states[s.item_id]
+				if hmap == nil then
+					hmap = {}
+					dynamic_hold_states[s.item_id] = hmap
+				end
+				hmap[st_hash] = true
+				log_info(string.format("Estado HOLD_SMOKE aprendido dinamicamente para %s: %s", hex32(s.item_id), hex32(st_hash)))
+			end
+		elseif not is_hold_smoke_state_for(s.item_id, st_hash)
+			and not is_drop_state_for(s.item_id, st_hash)
+			and not is_idle_state_for(s.item_id, st_hash)
+			and (elapsed_s - s.state_entered_s) >= 0.45
+			and (elapsed_s - s.active_since) >= 1.2
+			and dynamic_idle_states[s.item_id] == nil
+			and (def == nil or s.item_id == JOINT_ITEM_ID)
+		then
+			dynamic_idle_states[s.item_id] = st_hash
+			log_info(string.format("Estado IDLE aprendido dinamicamente para %s: %s", hex32(s.item_id), hex32(st_hash)))
+		end
+	end
+
 	local info_key = string.format("%s|%d|%d|%d", hex32(st_hash), item_cnt, use_cnt, use_lim)
 	if info_key ~= logged_item_info_key and (elapsed_s - last_diag_s) >= 0.15 then
 		logged_item_info_key = info_key
 		last_diag_s = elapsed_s
 		log_dbg(string.format(
-			"Estado item: state=%s count=%d uses=%d/%d ratio=%.3f prop_model=%s",
-			hex32(st_hash), item_cnt, use_cnt, use_lim, use_rat, if s.prop_model ~= "" then s.prop_model else "none"
+			"Estado item (%s): state=%s count=%d uses=%d/%d ratio=%.3f prop_model=%s",
+			s.item_kind, hex32(st_hash), item_cnt, use_cnt, use_lim, use_rat, if s.prop_model ~= "" then s.prop_model else "none"
 		))
 	end
 
@@ -2762,9 +3220,9 @@ local function update_hand_cigarette(ped: string): boolean
 	s.last_use_count = use_cnt
 	s.last_use_limit = use_lim
 
-	if st_hash == CIGARETTE_STATE_IDLE and s.prop_model ~= CIGARETTE_PACK_MODEL then
+	if is_idle_state_for(s.item_id, st_hash) and not is_pack_model(s.item_id, s.prop_model) then
 		cig_lit_ready = true
-	elseif st_hash == CIGARETTE_STATE_DROP then
+	elseif is_drop_state_for(s.item_id, st_hash) then
 		cig_lit_ready = false
 	end
 
@@ -2859,9 +3317,11 @@ vise.on_tick(function(dt: number)
 
 	local pmodel = get_entity_model64(ped)
 	if pmodel ~= "" then
-		load_pose_for_model(pmodel)
+		load_pose_for_model(pmodel, if mode == MODE_MOUTH then mouth_item_kind else pose_item_kind)
 		probe_mouth_bones(ped)
 	end
+
+	tick_pending_buff_check(ped)
 
 	local ok_dead, is_dead = ncall("ENTITY::IS_ENTITY_DEAD", "h,b->b", ped, false)
 	if ok_dead and is_dead == true then
@@ -2916,4 +3376,4 @@ if type(vise.on_unload) == "function" then
 	end)
 end
 
-log_info("Loaded v1.0! Universal Multi-Launcher (VISE + fallback) | 15 languages | Auto KBM/Pad | Menu: END")
+log_info("Loaded v1.1! All Smokeables (Cigarette/Cigar/Joint/Vape) + Long-Puff Buffs | 15 languages | Auto KBM/Pad | Menu: END")
