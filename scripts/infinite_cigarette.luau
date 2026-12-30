@@ -124,6 +124,12 @@ type LangTable = {
 	pad_dpad_down: string,
 	pad_lb_down: string,
 	pad_r3: string,
+	hint_select: string,
+	hint_adjust: string,
+	hint_back: string,
+	hint_close: string,
+	hint_orbit: string,
+	hint_zoom: string,
 }
 
 local I18N: { [string]: LangTable } = {
@@ -162,11 +168,17 @@ local I18N: { [string]: LangTable } = {
 		pose_yaw = "Rotation Yaw (Z)",
 		pose_bone = "Cycle Mouth Bone",
 		pose_reset = "Reset Default Position",
-		pose_footer = "Adjust live while cigarette is in mouth",
+		pose_footer = "Left/Right adjusts values | Mouse/WASD or R-Stick orbits camera",
 		pad_dpad_left = "D-Pad Left",
 		pad_dpad_down = "D-Pad Down",
 		pad_lb_down = "L1 + D-Pad Down",
 		pad_r3 = "R3 (Right Stick)",
+		hint_select = "SELECT",
+		hint_adjust = "ADJUST",
+		hint_back = "BACK",
+		hint_close = "CLOSE",
+		hint_orbit = "ORBIT CAM",
+		hint_zoom = "ZOOM",
 	},
 	pt = {
 		mod_title = "Cigarro Infinito",
@@ -203,11 +215,17 @@ local I18N: { [string]: LangTable } = {
 		pose_yaw = "Rotação Yaw (Z)",
 		pose_bone = "Trocar Osso da Boca",
 		pose_reset = "Resetar Posição Padrão",
-		pose_footer = "Ajuste ao vivo com o cigarro na boca",
+		pose_footer = "Setas Esq./Dir. ajustam | Mouse/WASD ou R-Stick gira a câmera",
 		pad_dpad_left = "D-Pad Esquerda",
 		pad_dpad_down = "D-Pad Baixo",
 		pad_lb_down = "L1 + D-Pad Baixo",
 		pad_r3 = "R3 (Analógico Dir.)",
+		hint_select = "SELECIONAR",
+		hint_adjust = "AJUSTAR",
+		hint_back = "VOLTAR",
+		hint_close = "FECHAR",
+		hint_orbit = "GIRAR CÂMERA",
+		hint_zoom = "ZOOM",
 	},
 	es = {
 		mod_title = "Cigarrillo Infinito",
@@ -244,11 +262,17 @@ local I18N: { [string]: LangTable } = {
 		pose_yaw = "Rotación Yaw (Z)",
 		pose_bone = "Cambiar Hueso de la Boca",
 		pose_reset = "Restablecer Posición",
-		pose_footer = "Ajusta en vivo con el cigarrillo en la boca",
+		pose_footer = "Izq./Der. ajusta | Ratón/WASD o Stick Der. gira la cámara",
 		pad_dpad_left = "Cruceta Izquierda",
 		pad_dpad_down = "Cruceta Abajo",
 		pad_lb_down = "L1 + Cruceta Abajo",
 		pad_r3 = "R3 (Stick Derecho)",
+		hint_select = "SELECCIONAR",
+		hint_adjust = "AJUSTAR",
+		hint_back = "VOLVER",
+		hint_close = "CERRAR",
+		hint_orbit = "GIRAR CÁMARA",
+		hint_zoom = "ZOOM",
 	},
 	fr = {
 		mod_title = "Cigarette Infinie",
@@ -285,11 +309,17 @@ local I18N: { [string]: LangTable } = {
 		pose_yaw = "Rotation Yaw (Z)",
 		pose_bone = "Changer l'Os de la Bouche",
 		pose_reset = "Réinitialiser Position",
-		pose_footer = "Ajustez en direct avec la cigarette en bouche",
+		pose_footer = "Gauche/Droite ajuste | Souris/WASD ou Stick D. tourne la caméra",
 		pad_dpad_left = "Croix Gauche",
 		pad_dpad_down = "Croix Bas",
 		pad_lb_down = "L1 + Croix Bas",
 		pad_r3 = "R3 (Stick Droit)",
+		hint_select = "SÉLECTIONNER",
+		hint_adjust = "AJUSTER",
+		hint_back = "RETOUR",
+		hint_close = "FERMER",
+		hint_orbit = "CAMÉRA",
+		hint_zoom = "ZOOM",
 	},
 	de = {
 		mod_title = "Unendliche Zigarette",
@@ -326,11 +356,17 @@ local I18N: { [string]: LangTable } = {
 		pose_yaw = "Drehung Yaw (Z)",
 		pose_bone = "Mundknochen Wechseln",
 		pose_reset = "Standardposition Zurücksetzen",
-		pose_footer = "Live anpassen mit Zigarette im Mund",
+		pose_footer = "Links/Rechts ändert Werte | Maus/WASD oder R-Stick dreht Kamera",
 		pad_dpad_left = "Steuerkreuz Links",
 		pad_dpad_down = "Steuerkreuz Unten",
 		pad_lb_down = "L1 + Steuerkreuz Unten",
 		pad_r3 = "R3 (Rechter Stick)",
+		hint_select = "AUSWÄHLEN",
+		hint_adjust = "ANPASSEN",
+		hint_back = "ZURÜCK",
+		hint_close = "SCHLIESSEN",
+		hint_orbit = "KAMERA",
+		hint_zoom = "ZOOM",
 	},
 	it = {
 		mod_title = "Sigaretta Infinita",
@@ -367,11 +403,17 @@ local I18N: { [string]: LangTable } = {
 		pose_yaw = "Rotazione Yaw (Z)",
 		pose_bone = "Cambia Osso Bocca",
 		pose_reset = "Ripristina Posizione",
-		pose_footer = "Regola dal vivo con la sigaretta in bocca",
+		pose_footer = "Sin./Des. regola | Mouse/WASD o Stick Des. ruota telecamera",
 		pad_dpad_left = "D-Pad Sinistra",
 		pad_dpad_down = "D-Pad Giù",
 		pad_lb_down = "L1 + D-Pad Giù",
 		pad_r3 = "R3 (Levetta Destra)",
+		hint_select = "SELEZIONA",
+		hint_adjust = "REGOLA",
+		hint_back = "INDIETRO",
+		hint_close = "CHIUDI",
+		hint_orbit = "RUOTA CAM",
+		hint_zoom = "ZOOM",
 	},
 	pl = {
 		mod_title = "Nieskończony Papieros",
@@ -408,11 +450,17 @@ local I18N: { [string]: LangTable } = {
 		pose_yaw = "Obrót Yaw (Z)",
 		pose_bone = "Zmień Kość Ust",
 		pose_reset = "Przywróć Domyślną Pozycję",
-		pose_footer = "Reguluj na żywo z papierosem w ustach",
+		pose_footer = "Lewo/Prawo zmienia wartości | Mysz/WASD lub P. Drążek obraca kamerę",
 		pad_dpad_left = "Krzyżak Lewo",
 		pad_dpad_down = "Krzyżak Dół",
 		pad_lb_down = "L1 + Krzyżak Dół",
 		pad_r3 = "R3 (Prawy Drążek)",
+		hint_select = "WYBIERZ",
+		hint_adjust = "ZMIEŃ",
+		hint_back = "WRÓĆ",
+		hint_close = "ZAMKNIJ",
+		hint_orbit = "KAMERA",
+		hint_zoom = "ZOOM",
 	},
 	ru = {
 		mod_title = "Бесконечная Сигарета",
@@ -449,11 +497,17 @@ local I18N: { [string]: LangTable } = {
 		pose_yaw = "Поворот Yaw (Z)",
 		pose_bone = "Сменить Кость Рта",
 		pose_reset = "Сбросить Позицию",
-		pose_footer = "Настройка в реальном времени с сигаретой во рту",
+		pose_footer = "Влево/Вправо: настройка | Мышь/WASD или R-Стик: вращение камеры",
 		pad_dpad_left = "Крестовина Влево",
 		pad_dpad_down = "Крестовина Вниз",
 		pad_lb_down = "L1 + Крестовина Вниз",
 		pad_r3 = "R3 (Правый Стик)",
+		hint_select = "ВЫБРАТЬ",
+		hint_adjust = "ИЗМЕНИТЬ",
+		hint_back = "НАЗАД",
+		hint_close = "ЗАКРЫТЬ",
+		hint_orbit = "КАМЕРА",
+		hint_zoom = "ЗУМ",
 	},
 	ja = {
 		mod_title = "無限タバコ",
@@ -490,11 +544,17 @@ local I18N: { [string]: LangTable } = {
 		pose_yaw = "回転 Yaw (Z)",
 		pose_bone = "ボーン切替",
 		pose_reset = "デフォルト位置に戻す",
-		pose_footer = "口にくわえた状態でリアルタイム調整",
+		pose_footer = "左右で調整 | マウス/WASD・右スティックでカメラ回転",
 		pad_dpad_left = "方向キー左",
 		pad_dpad_down = "方向キー下",
 		pad_lb_down = "L1 + 方向キー下",
 		pad_r3 = "R3 (右スティック)",
+		hint_select = "選択",
+		hint_adjust = "調整",
+		hint_back = "戻る",
+		hint_close = "閉じる",
+		hint_orbit = "カメラ回転",
+		hint_zoom = "ズーム",
 	},
 	ko = {
 		mod_title = "무한 담배",
@@ -531,11 +591,17 @@ local I18N: { [string]: LangTable } = {
 		pose_yaw = "회전 Yaw (Z)",
 		pose_bone = "입 본 변경",
 		pose_reset = "기본 위치로 초기화",
-		pose_footer = "담배를 입에 문 상태에서 실시간 조정",
+		pose_footer = "좌/우로 값 조정 | 마우스/WASD 또는 오른쪽 스틱으로 카메라 회전",
 		pad_dpad_left = "방향키 왼쪽",
 		pad_dpad_down = "방향키 아래",
 		pad_lb_down = "L1 + 방향키 아래",
 		pad_r3 = "R3 (오른쪽 스틱)",
+		hint_select = "선택",
+		hint_adjust = "조정",
+		hint_back = "뒤로",
+		hint_close = "닫기",
+		hint_orbit = "카메라 회전",
+		hint_zoom = "줌",
 	},
 	zh_cn = {
 		mod_title = "无限香烟",
@@ -572,11 +638,17 @@ local I18N: { [string]: LangTable } = {
 		pose_yaw = "旋转 Yaw (Z)",
 		pose_bone = "切换嘴部骨骼",
 		pose_reset = "重置默认位置",
-		pose_footer = "叼着香烟时可实时微调",
+		pose_footer = "左右键微调 | 鼠标/WASD 或右摇杆旋转视角",
 		pad_dpad_left = "方向键左",
 		pad_dpad_down = "方向键下",
 		pad_lb_down = "L1 + 方向键下",
 		pad_r3 = "R3 (右摇杆)",
+		hint_select = "选择",
+		hint_adjust = "调整",
+		hint_back = "返回",
+		hint_close = "关闭",
+		hint_orbit = "旋转视角",
+		hint_zoom = "缩放",
 	},
 	zh_tw = {
 		mod_title = "無限香菸",
@@ -613,11 +685,17 @@ local I18N: { [string]: LangTable } = {
 		pose_yaw = "旋轉 Yaw (Z)",
 		pose_bone = "切換嘴部骨骼",
 		pose_reset = "重設預設位置",
-		pose_footer = "叼著香菸時可即時微調",
+		pose_footer = "左右鍵微調 | 滑鼠/WASD 或右類比旋轉視角",
 		pad_dpad_left = "方向鍵左",
 		pad_dpad_down = "方向鍵下",
 		pad_lb_down = "L1 + 方向鍵下",
 		pad_r3 = "R3 (右類比)",
+		hint_select = "選擇",
+		hint_adjust = "調整",
+		hint_back = "返回",
+		hint_close = "關閉",
+		hint_orbit = "旋轉視角",
+		hint_zoom = "縮放",
 	},
 	tr = {
 		mod_title = "Sonsuz Sigara",
@@ -654,11 +732,17 @@ local I18N: { [string]: LangTable } = {
 		pose_yaw = "Döndürme Yaw (Z)",
 		pose_bone = "Ağız Kemiğini Değiştir",
 		pose_reset = "Varsayılan Konuma Sıfırla",
-		pose_footer = "Sigara ağızdayken canlı ayarla",
+		pose_footer = "Sol/Sağ ile ayarla | Fare/WASD veya Sağ Çubuk ile kamerayı döndür",
 		pad_dpad_left = "D-Pad Sol",
 		pad_dpad_down = "D-Pad Aşağı",
 		pad_lb_down = "L1 + D-Pad Aşağı",
 		pad_r3 = "R3 (Sağ Çubuk)",
+		hint_select = "SEÇ",
+		hint_adjust = "AYARLA",
+		hint_back = "GERİ",
+		hint_close = "KAPAT",
+		hint_orbit = "KAMERA",
+		hint_zoom = "YAKINLAŞ",
 	},
 	ar = {
 		mod_title = "سيجارة لا نهائية",
@@ -695,11 +779,17 @@ local I18N: { [string]: LangTable } = {
 		pose_yaw = "الدوران Yaw (Z)",
 		pose_bone = "تغيير عظم الفم",
 		pose_reset = "إعادة الموضع الافتراضي",
-		pose_footer = "تعديل مباشر أثناء وجود السيجارة في الفم",
+		pose_footer = "يسار/يمين للتعديل | الماوس/WASD أو العصا اليمنى لتدوير الكاميرا",
 		pad_dpad_left = "D-Pad يسار",
 		pad_dpad_down = "D-Pad أسفل",
 		pad_lb_down = "L1 + D-Pad أسفل",
 		pad_r3 = "R3",
+		hint_select = "اختيار",
+		hint_adjust = "تعديل",
+		hint_back = "رجوع",
+		hint_close = "إغلاق",
+		hint_orbit = "تدوير الكاميرا",
+		hint_zoom = "تكبير",
 	},
 	vi = {
 		mod_title = "Thuốc Lá Vô Hạn",
@@ -736,11 +826,17 @@ local I18N: { [string]: LangTable } = {
 		pose_yaw = "Xoay Yaw (Z)",
 		pose_bone = "Đổi Xương Miệng",
 		pose_reset = "Đặt Lại Vị Trí Mặc Định",
-		pose_footer = "Chỉnh trực tiếp khi đang ngậm thuốc",
+		pose_footer = "Trái/Phải để chỉnh | Chuột/WASD hoặc Cần Phải xoay camera",
 		pad_dpad_left = "D-Pad Trái",
 		pad_dpad_down = "D-Pad Xuống",
 		pad_lb_down = "L1 + D-Pad Xuống",
 		pad_r3 = "R3 (Cần Phải)",
+		hint_select = "CHỌN",
+		hint_adjust = "ĐIỀU CHỈNH",
+		hint_back = "QUAY LẠI",
+		hint_close = "ĐÓNG",
+		hint_orbit = "XOAY CAMERA",
+		hint_zoom = "THU PHÓNG",
 	},
 }
 
@@ -842,8 +938,8 @@ local CIGARETTE_STATE_HOLD_SMOKE_B = 0x4CD59202
 
 -- Teclas e botões vigiados para detecção automática ao vivo de Teclado/Mouse vs Controle
 local KBM_DETECT_KEYS: { string } = {
-	"W", "A", "S", "D", "SPACE", "SHIFT", "CTRL", "C", "E", "F", "G", "H", "P", "Q", "R",
-	"TAB", "ENTER", "ESC", "LMB", "RMB", "UP", "DOWN", "LEFT", "RIGHT", "END",
+	"W", "A", "S", "D", "SPACE", "SHIFT", "CTRL", "C", "E", "F", "G", "H", "P", "Q", "R", "Z", "X",
+	"TAB", "ENTER", "BACKSPACE", "ESC", "LMB", "RMB", "UP", "DOWN", "LEFT", "RIGHT", "END",
 }
 local PAD_DETECT_BUTTONS: { string } = {
 	"A", "B", "X", "Y", "LB", "RB", "LT", "RT", "LS", "RS",
@@ -954,6 +1050,17 @@ local prev_non_drop_state = 0
 
 local main_menu: any = nil
 local pose_menu: any = nil
+
+-- Estado da câmera de calibração orbital ao redor do rosto (Mouth Position)
+local DEFAULT_CAM_HASH = vise.joaat("DEFAULT_SCRIPTED_CAMERA")
+local INPUT_LOOK_LR_HASH = vise.joaat("INPUT_LOOK_LR")
+local INPUT_LOOK_UD_HASH = vise.joaat("INPUT_LOOK_UD")
+local FACE_CAM_ROT_ORDER = 2
+local face_cam_handle: number? = nil
+local face_cam_yaw: number = 0.0 -- radianos: direção do rosto -> câmera
+local face_cam_pitch: number = 0.08 -- radianos: elevação da câmera
+local face_cam_dist: number = 0.58 -- metros de distância do rosto
+local face_cam_fov: number = 38.0
 
 -- ============================================================================
 -- Helpers seguros de log e chamadas nativas
@@ -1202,6 +1309,16 @@ local function update_active_input_device()
 				active_input_device = "kbm"
 				return
 			end
+		end
+	end
+
+	-- Sincroniza também com o último dispositivo detectado pelo ui_kit durante menus
+	if UI ~= nil and UI.input ~= nil and type(UI.input.device) == "function" and ui_is_busy() then
+		local dev = UI.input.device()
+		if dev == "keyboard" then
+			active_input_device = "kbm"
+		elseif dev == "pad" then
+			active_input_device = "pad"
 		end
 	end
 end
@@ -2025,6 +2142,310 @@ local function draw_dpad_prompt(label: string, direction: "left" | "down", right
 	draw_native_outlined(label, word_x, cap_y, size, C.text, "right")
 end
 
+-- Desenha uma faixa horizontal de dicas de Teclado & Mouse no canto inferior direito
+-- usando o mesmo estilo nativo de teclas brancas arredondadas do GTA VI.
+local function draw_kbm_hints_row(items: { { key: string, label: string } }, right_x: number?, cap_top: number?)
+	local H = Look.hints
+	local x = right_x or (Draw.width() - H.right)
+	local cap_y = cap_top or H.cap_top
+	local bh = H.button
+	local ky = cap_y - (H.cap_top - H.button_top)
+	local size = Draw.cap_size(H.cap, "heavy")
+	local ring = math.max(2, bh * 0.09)
+	local outer_r = bh * 0.26
+	local inner_r = bh * 0.20
+
+	for i = #items, 1, -1 do
+		local item = items[i]
+		local key_text = string.upper(item.key)
+		local word = string.upper(item.label)
+		local key_size = if #key_text <= 2 then bh * 0.62 elseif #key_text <= 5 then bh * 0.48 else bh * 0.42
+		local key_pad = if #key_text <= 2 then 14 else 18
+		local bw = math.max(bh, Draw.measure(key_text, key_size, "heavy", 0) + key_pad)
+		local kx = x - bw
+
+		if type(Draw.round_rect) == "function" then
+			Draw.round_rect(kx, ky, bw, bh, outer_r, { 26, 26, 30, 0.94 })
+			Draw.round_rect(kx + ring, ky + ring, bw - ring * 2, bh - ring * 2, inner_r, { 248, 248, 248, 1.0 })
+		else
+			Draw.rect(kx, ky, bw, bh, { 26, 26, 30, 0.94 })
+			Draw.rect(kx + ring, ky + ring, bw - ring * 2, bh - ring * 2, { 248, 248, 248, 1.0 })
+		end
+
+		Draw.text(key_text, kx + bw * 0.5, ky + (bh - key_size) * 0.48, {
+			size = key_size,
+			face = "heavy",
+			color = { 18, 18, 22, 1.0 },
+			align = "center",
+		})
+
+		local word_x = kx - H.word_gap
+		draw_native_outlined(word, word_x, cap_y, size, C.text, "right")
+		x = word_x - Draw.measure(word, size, "heavy", H.tracking) - H.pair_gap
+	end
+end
+
+-- ============================================================================
+-- Câmera Orbital de Close-Up no Rosto (ativa somente dentro de Mouth Position)
+-- ============================================================================
+
+local function get_face_target_coords(ped: string): (number?, number?, number?)
+	local head_idx = resolve_bone_index(ped, "SKEL_Head")
+	if head_idx >= 0 then
+		local ok_b, bx, by, bz = ncall("ENTITY::GET_WORLD_POSITION_OF_ENTITY_BONE", "h,i32->v3", ped, head_idx)
+		if ok_b and type(bx) == "number" then
+			return bx, by, bz + 0.01
+		end
+	end
+	local ok_p, px, py, pz = ncall("ENTITY::GET_ENTITY_COORDS", "h,b->v3", ped, true)
+	if ok_p and type(px) == "number" then
+		return px, py, pz + 0.62
+	end
+	return nil, nil, nil
+end
+
+local function apply_face_cam_transform(ped: string)
+	if face_cam_handle == nil then
+		return
+	end
+	local tx, ty, tz = get_face_target_coords(ped)
+	if tx == nil or ty == nil or tz == nil then
+		return
+	end
+
+	-- Vetor unitário do rosto para a câmera (convenção RAGE: +Y norte, +X leste, +Z cima)
+	local cos_p = math.cos(face_cam_pitch)
+	local sin_p = math.sin(face_cam_pitch)
+	local sin_y = math.sin(face_cam_yaw)
+	local cos_y = math.cos(face_cam_yaw)
+
+	local ux = -sin_y * cos_p
+	local uy = cos_y * cos_p
+	local uz = sin_p
+
+	-- Câmera olhando diretamente para o alvo: cam_pitch = -face_cam_pitch, cam_yaw = face_cam_yaw + pi
+	local cam_pitch = -face_cam_pitch
+	local cam_yaw = face_cam_yaw + math.pi
+
+	-- Desloca o enquadramento levemente para a esquerda da câmera para que o rosto fique
+	-- centralizado na área livre à direita do painel de menu (que ocupa o lado esquerdo).
+	local cam_right_x = math.cos(cam_yaw)
+	local cam_right_y = math.sin(cam_yaw)
+	local frame_shift = -0.075 * (face_cam_dist / 0.58)
+
+	local cx = tx + ux * face_cam_dist + cam_right_x * frame_shift
+	local cy = ty + uy * face_cam_dist + cam_right_y * frame_shift
+	local cz = tz + uz * face_cam_dist
+
+	local cam = face_cam_handle :: number
+	ncall("CAMERA::SET_CAM_COORD", "i32,v3,b->", cam, cx, cy, cz, false)
+	ncall("CAMERA::SET_CAM_ROT", "i32,v3,i32,b->", cam, cam_pitch, 0.0, cam_yaw, FACE_CAM_ROT_ORDER, false)
+	ncall("CAMERA::SET_CAM_FOV", "i32,f32->", cam, face_cam_fov)
+end
+
+local function stop_face_camera(instant: boolean?)
+	if face_cam_handle == nil then
+		return
+	end
+	local cam = face_cam_handle
+	face_cam_handle = nil
+	local ease = if instant == true then false else true
+	local ease_ms = if instant == true then 0 else 250
+	ncall("CAMERA::RENDER_SCRIPT_CAMS", "b,b,i32,b,b,i32->", false, ease, ease_ms, true, false, 0)
+	local ok_ex, exists = ncall("CAMERA::DOES_CAM_EXIST", "i32->b", cam)
+	if ok_ex and exists == true then
+		ncall("CAMERA::SET_CAM_ACTIVE", "i32,b->", cam, false)
+		ncall("CAMERA::DESTROY_CAM", "i32,b->", cam, false)
+	end
+	log_dbg("Câmera orbital de rosto encerrada.")
+end
+
+local function start_face_camera(ped: string)
+	if face_cam_handle ~= nil then
+		return
+	end
+	local tx, ty, tz = get_face_target_coords(ped)
+	if tx == nil or ty == nil or tz == nil then
+		return
+	end
+
+	-- Inicia olhando de frente para o rosto do personagem com leve ângulo 3/4 (~20 graus)
+	local ok_f, fx, fy, _fz = ncall("ENTITY::GET_ENTITY_FORWARD_VECTOR", "h->v3", ped)
+	if ok_f and type(fx) == "number" and type(fy) == "number" then
+		face_cam_yaw = math.atan2(-fx, fy) + 0.35
+	else
+		face_cam_yaw = 0.35
+	end
+	face_cam_pitch = 0.08
+	face_cam_dist = 0.58
+	face_cam_fov = 38.0
+
+	local cam_pitch = -face_cam_pitch
+	local cam_yaw = face_cam_yaw + math.pi
+	local ok_cam, cam = ncall(
+		"CAMERA::CREATE_CAMERA_WITH_PARAMS",
+		"u32,v3,v3,f32,b,i32->i32",
+		DEFAULT_CAM_HASH,
+		tx, ty, tz,
+		cam_pitch, 0.0, cam_yaw,
+		face_cam_fov,
+		true,
+		FACE_CAM_ROT_ORDER
+	)
+	if not ok_cam or type(cam) ~= "number" or cam == 0 then
+		log_dbg("Falha ao criar câmera de calibração: " .. tostring(cam))
+		return
+	end
+
+	face_cam_handle = cam
+	ncall("CAMERA::SET_CAM_NEAR_CLIP", "i32,f32->", cam, 0.05)
+	apply_face_cam_transform(ped)
+	ncall("CAMERA::SET_CAM_ACTIVE", "i32,b->", cam, true)
+	ncall("CAMERA::RENDER_SCRIPT_CAMS", "b,b,i32,b,b,i32->", true, true, 250, true, false, 0)
+	log_dbg("Câmera orbital de rosto ativada (cam=" .. tostring(cam) .. ")")
+end
+
+local function update_face_camera(ped: string, dt: number)
+	if face_cam_handle == nil then
+		return
+	end
+	local ok_ex, exists = ncall("CAMERA::DOES_CAM_EXIST", "i32->b", face_cam_handle)
+	if not ok_ex or exists ~= true then
+		face_cam_handle = nil
+		return
+	end
+
+	local step_dt = math.clamp(if dt > 0 then dt else (1.0 / 60.0), 0.001, 0.1)
+
+	-- 1. Controle: Analógico Direito (RX/RY) gira a câmera; LT/RT controla zoom
+	local used_pad_orbit = false
+	if has_pad_api() and vise.input.pad_connected() and has_pad_axis_api() then
+		local rx = vise.input.pad_axis("RX")
+		local ry = vise.input.pad_axis("RY")
+		if math.abs(rx) > 0.12 or math.abs(ry) > 0.12 then
+			face_cam_yaw -= rx * 2.4 * step_dt
+			face_cam_pitch = math.clamp(face_cam_pitch + ry * 1.6 * step_dt, -0.75, 0.95)
+			active_input_device = "pad"
+			used_pad_orbit = true
+		end
+		local lt = vise.input.pad_axis("LT")
+		local rt = vise.input.pad_axis("RT")
+		if lt > 0.15 then
+			face_cam_dist = math.clamp(face_cam_dist + lt * 0.85 * step_dt, 0.28, 1.40)
+			active_input_device = "pad"
+		end
+		if rt > 0.15 then
+			face_cam_dist = math.clamp(face_cam_dist - rt * 0.85 * step_dt, 0.28, 1.40)
+			active_input_device = "pad"
+		end
+	end
+
+	-- 2. Mouse: movimentação livre gira a câmera ao redor do rosto
+	if not used_pad_orbit then
+		local ok_lx, mlr = ncall("PAD::GET_CONTROL_UNBOUND_NORMAL", "i32,u32->f32", 0, INPUT_LOOK_LR_HASH)
+		local ok_ly, mud = ncall("PAD::GET_CONTROL_UNBOUND_NORMAL", "i32,u32->f32", 0, INPUT_LOOK_UD_HASH)
+		if (not ok_lx or mlr == 0.0) and (not ok_ly or mud == 0.0) then
+			ok_lx, mlr = ncall("PAD::GET_CONTROL_NORMAL", "i32,u32->f32", 0, INPUT_LOOK_LR_HASH)
+			ok_ly, mud = ncall("PAD::GET_CONTROL_NORMAL", "i32,u32->f32", 0, INPUT_LOOK_UD_HASH)
+		end
+		if ok_lx and type(mlr) == "number" and math.abs(mlr) > 0.002 then
+			face_cam_yaw -= math.clamp(mlr, -1.5, 1.5) * 0.14
+			if math.abs(mlr) > 0.01 then
+				active_input_device = "kbm"
+			end
+		end
+		if ok_ly and type(mud) == "number" and math.abs(mud) > 0.002 then
+			face_cam_pitch = math.clamp(face_cam_pitch + math.clamp(mud, -1.5, 1.5) * 0.10, -0.75, 0.95)
+			if math.abs(mud) > 0.01 then
+				active_input_device = "kbm"
+			end
+		end
+	end
+
+	-- 3. Teclado: W/A/S/D gira ao redor do rosto; Z/X aproxima/afasta (sem conflitar com as setinhas!)
+	if has_key_api() then
+		local orbited_kbm = false
+		if vise.input.is_down("A") then
+			face_cam_yaw += 2.2 * step_dt
+			orbited_kbm = true
+		end
+		if vise.input.is_down("D") then
+			face_cam_yaw -= 2.2 * step_dt
+			orbited_kbm = true
+		end
+		if vise.input.is_down("W") then
+			face_cam_pitch = math.clamp(face_cam_pitch + 1.5 * step_dt, -0.75, 0.95)
+			orbited_kbm = true
+		end
+		if vise.input.is_down("S") then
+			face_cam_pitch = math.clamp(face_cam_pitch - 1.5 * step_dt, -0.75, 0.95)
+			orbited_kbm = true
+		end
+		if vise.input.is_down("Z") or vise.input.is_down("=") then
+			face_cam_dist = math.clamp(face_cam_dist - 0.85 * step_dt, 0.28, 1.40)
+			orbited_kbm = true
+		end
+		if vise.input.is_down("X") or vise.input.is_down("-") then
+			face_cam_dist = math.clamp(face_cam_dist + 0.85 * step_dt, 0.28, 1.40)
+			orbited_kbm = true
+		end
+		if orbited_kbm then
+			active_input_device = "kbm"
+		end
+	end
+
+	apply_face_cam_transform(ped)
+end
+
+-- Envolve o draw do menu do ui_kit para exibir prompts adaptados a Teclado/Mouse ou Controle
+-- (em vez de mostrar sempre botões A/B do controle no canto inferior direito).
+local function attach_adaptive_menu_ui(menu: any, is_pose_menu: boolean)
+	if menu == nil or type(menu.draw) ~= "function" then
+		return
+	end
+	local base_draw = menu.draw
+	menu.draw = function(self_: any, on_top: boolean?)
+		-- Desenha o painel nativo do menu sem as dicas fixas de controle (passando false)
+		base_draw(self_, false)
+		if not on_top then
+			return
+		end
+
+		local t = L()
+		local row = if type(self_.current) == "function" then self_:current() else nil
+		local is_adjustable = row ~= nil and (row.kind == "slider" or row.kind == "choice")
+		local back_label = if is_pose_menu then t.hint_back else t.hint_close
+
+		if active_input_device == "kbm" or not (has_pad_api() and vise.input.pad_connected()) then
+			local items: { { key: string, label: string } } = {}
+			if is_pose_menu then
+				table.insert(items, { key = "MOUSE / WASD", label = t.hint_orbit })
+				table.insert(items, { key = "Z / X", label = t.hint_zoom })
+			end
+			if is_adjustable then
+				table.insert(items, { key = "< / >", label = t.hint_adjust })
+			else
+				table.insert(items, { key = "ENTER", label = t.hint_select })
+			end
+			table.insert(items, { key = "BACKSPACE", label = back_label })
+			draw_kbm_hints_row(items)
+		else
+			local hints: { { any } } = {}
+			if is_pose_menu then
+				table.insert(hints, { "btn_rs", t.hint_orbit })
+				table.insert(hints, { "btn_lt", t.hint_zoom })
+			end
+			if is_adjustable then
+				table.insert(hints, { "btn_dpad", t.hint_adjust })
+			else
+				table.insert(hints, { "accept", t.hint_select })
+			end
+			table.insert(hints, { "back", back_label })
+			UI.hints(hints)
+		end
+	end
+end
+
 local function is_hand_ready_for_mouth(): boolean
 	if mode ~= MODE_HAND or session == nil or not cig_lit_ready then
 		return false
@@ -2094,32 +2515,32 @@ local function rebuild_menus()
 	local smoke_options = { t.menu_smoke_both, t.menu_smoke_ember, t.menu_smoke_off }
 
 	pose_menu = UI.menu(t.pose_title, {
-		UI.slider(t.pose_x, { min = -0.25, max = 0.25, step = 0.005, value = pose.ox }, function(v: number)
+		UI.slider(t.pose_x, { id = "ox", min = -0.25, max = 0.25, step = 0.005, value = pose.ox, format = "< %.3f >" }, function(v: number)
 			pose.ox = v
 			save_pose()
 			reattach_mouth_prop_live()
 		end),
-		UI.slider(t.pose_y, { min = -0.25, max = 0.25, step = 0.005, value = pose.oy }, function(v: number)
+		UI.slider(t.pose_y, { id = "oy", min = -0.25, max = 0.25, step = 0.005, value = pose.oy, format = "< %.3f >" }, function(v: number)
 			pose.oy = v
 			save_pose()
 			reattach_mouth_prop_live()
 		end),
-		UI.slider(t.pose_z, { min = -0.25, max = 0.25, step = 0.005, value = pose.oz }, function(v: number)
+		UI.slider(t.pose_z, { id = "oz", min = -0.25, max = 0.25, step = 0.005, value = pose.oz, format = "< %.3f >" }, function(v: number)
 			pose.oz = v
 			save_pose()
 			reattach_mouth_prop_live()
 		end),
-		UI.slider(t.pose_pitch, { min = -180, max = 180, step = 5, value = pose.rx }, function(v: number)
+		UI.slider(t.pose_pitch, { id = "rx", min = -180, max = 180, step = 2, value = pose.rx, format = "< %d >" }, function(v: number)
 			pose.rx = v
 			save_pose()
 			reattach_mouth_prop_live()
 		end),
-		UI.slider(t.pose_roll, { min = -180, max = 180, step = 5, value = pose.ry }, function(v: number)
+		UI.slider(t.pose_roll, { id = "ry", min = -180, max = 180, step = 2, value = pose.ry, format = "< %d >" }, function(v: number)
 			pose.ry = v
 			save_pose()
 			reattach_mouth_prop_live()
 		end),
-		UI.slider(t.pose_yaw, { min = -180, max = 180, step = 5, value = pose.rz }, function(v: number)
+		UI.slider(t.pose_yaw, { id = "rz", min = -180, max = 180, step = 2, value = pose.rz, format = "< %d >" }, function(v: number)
 			pose.rz = v
 			save_pose()
 			reattach_mouth_prop_live()
@@ -2145,14 +2566,24 @@ local function rebuild_menus()
 			pose = table.clone(DEFAULT_POSE)
 			save_pose()
 			reattach_mouth_prop_live()
+			if pose_menu ~= nil and type(pose_menu.set_value) == "function" then
+				pose_menu:set_value("ox", pose.ox)
+				pose_menu:set_value("oy", pose.oy)
+				pose_menu:set_value("oz", pose.oz)
+				pose_menu:set_value("rx", pose.rx)
+				pose_menu:set_value("ry", pose.ry)
+				pose_menu:set_value("rz", pose.rz)
+			end
 			UI.notify(L().notify_pose_reset)
 		end),
-	}, { footer = t.pose_footer })
+	}, { footer = t.pose_footer, blur = false })
+	attach_adaptive_menu_ui(pose_menu, true)
 
 	main_menu = UI.menu(t.mod_title, {
 		UI.toggle(t.menu_enabled, cfg.enabled, function(on: boolean)
 			cfg.enabled = on
 			if not on then
+				stop_face_camera(false)
 				clear_mouth_cigarette(true)
 				mode = MODE_IDLE
 			end
@@ -2209,7 +2640,8 @@ local function rebuild_menus()
 				UI.notify(L().notify_no_mouth_cig)
 			end
 		end),
-	}, { footer = t.menu_footer })
+	}, { footer = t.menu_footer, blur = false })
+	attach_adaptive_menu_ui(main_menu, false)
 end
 
 local function update_game_language(force: boolean)
@@ -2356,12 +2788,26 @@ if UI ~= nil and type(UI.open_with) == "function" then
 			return
 		end
 		if UI.is_open(main_menu) then
-			main_menu:close()
+			if type(UI.toggle_open) == "function" then
+				UI.toggle_open(main_menu)
+			else
+				if pose_menu ~= nil and pose_menu.is_open then
+					pose_menu:close()
+				end
+				main_menu:close()
+			end
+			stop_face_camera(false)
 		else
 			rebuild_menus()
 			main_menu:open()
 		end
 	end, { key = "END" })
+end
+
+if vise ~= nil and vise.events ~= nil and type(vise.events.on) == "function" then
+	pcall(vise.events.on, "vise.mods.restore_all", function()
+		stop_face_camera(true)
+	end)
 end
 
 local startup_notified = false
@@ -2387,11 +2833,26 @@ vise.on_tick(function(dt: number)
 		safe_notify(L().notify_loaded)
 	end
 
+	local ped = get_player_ped()
+	local want_face_cam = cfg.enabled and ped ~= nil and pose_menu ~= nil and pose_menu.is_open == true
+	if want_face_cam and ped ~= nil then
+		local ok_dead_cam, dead_cam = ncall("ENTITY::IS_ENTITY_DEAD", "h,b->b", ped, false)
+		if ok_dead_cam and dead_cam == true then
+			stop_face_camera(false)
+		else
+			if face_cam_handle == nil then
+				start_face_camera(ped)
+			end
+			update_face_camera(ped, dt)
+		end
+	elseif face_cam_handle ~= nil then
+		stop_face_camera(false)
+	end
+
 	if not cfg.enabled then
 		return
 	end
 
-	local ped = get_player_ped()
 	if ped == nil then
 		return
 	end
@@ -2448,6 +2909,7 @@ if type(vise.on_unload) == "function" then
 			hud_handle:remove()
 		end
 		if reason ~= "shutdown" then
+			stop_face_camera(true)
 			clear_mouth_cigarette(true)
 			cleanup_discarded_butts(true)
 		end

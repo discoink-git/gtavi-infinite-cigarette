@@ -9,7 +9,7 @@
 - **Hands-Free Lit Cigarette in Mouth:** Press **`D-Pad Left`** (Controller) or **`C`** (Keyboard) once the cigarette is lit to keep it in your mouth with a subtle ember glow while freeing your hands. Press again to drop it naturally onto the ground with physics.
 - **15 Languages (Auto-Detected):** Automatically matches the in-game language (`LOCALIZATION::GET_CURRENT_LANGUAGE`): English, Portuguese, Spanish, French, German, Italian, Polish, Russian, Japanese, Korean, Simplified Chinese, Traditional Chinese, Turkish, Arabic, and Vietnamese.
 - **Live Keyboard/Mouse ↔ Controller HUD:** Dynamically switches between native-style key cap and directional highlighted D-Pad icon as you play.
-- **Live Calibration Menu (`End`):** Adjust mouth position/rotation per character (saved automatically), rebind controls, and toggle ember/smoke FX.
+- **Live Calibration Menu (`End`) & Orbital Face Camera:** Opens cleanly with no background blur and adaptive Keyboard/Mouse ↔ Controller prompts. Selecting **Adjust Mouth Position** smoothly moves the camera close to your character's face so you can orbit around the head (`Mouse` / `WASD` / `Right Stick`) and zoom (`Z`/`X` or `LT`/`RT`) while tweaking offsets and rotations live with Left/Right arrows (saved automatically per character).
 
 ---
 
