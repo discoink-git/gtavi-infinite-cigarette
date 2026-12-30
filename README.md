@@ -6,7 +6,7 @@
 
 ## Features
 - **Infinite Cigarette Duration:** Never burns out or auto-discards (even when holding `SMOKE` continuously, or lighting a second cigarette while one is in your mouth). Native manual `DROP` works normally.
-- **Hands-Free Lit Cigarette in Mouth:** Press **`D-Pad Left`** (Controller) or **`H`** (Keyboard) once the cigarette is lit to keep it in your mouth with a subtle ember glow while freeing your hands. Press again to drop it naturally onto the ground with physics.
+- **Hands-Free Lit Cigarette in Mouth:** Press **`D-Pad Left`** (Controller) or **`C`** (Keyboard) once the cigarette is lit to keep it in your mouth with a subtle ember glow while freeing your hands. Press again to drop it naturally onto the ground with physics.
 - **15 Languages (Auto-Detected):** Automatically matches the in-game language (`LOCALIZATION::GET_CURRENT_LANGUAGE`): English, Portuguese, Spanish, French, German, Italian, Polish, Russian, Japanese, Korean, Simplified Chinese, Traditional Chinese, Turkish, Arabic, and Vietnamese.
 - **Live Keyboard/Mouse ↔ Controller HUD:** Dynamically switches between native-style key cap and directional highlighted D-Pad icon as you play.
 - **Live Calibration Menu (`End`):** Adjust mouth position/rotation per character (saved automatically), rebind controls, and toggle ember/smoke FX.

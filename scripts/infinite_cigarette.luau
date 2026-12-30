@@ -830,19 +830,19 @@ local SMOKE_PTFX_EFFECTS: { { name: string, scale: number } } = {
 	{ name = "ent_amb_sewer_drips_steam", scale = 0.05 },
 }
 
-local KEY_CHOICES = { "H", "J", "K", "G", "B", "T", "Q" }
+local KEY_CHOICES = { "C", "P", "J", "K", "G", "B", "T", "H" }
 
 local CIGARETTE_ITEM_ID = 0x3C9C3511
 local CIGARETTE_PACK_MODEL = "0x8D0D515E6493C977"
 local CIGARETTE_LIT_MODEL = "0x53442208CADE38BC"
 local CIGARETTE_STATE_IDLE = 0xDAB19AE6
-local CIGARETTE_STATE_DROP = 0xENDD1E8D1
+local CIGARETTE_STATE_DROP = 0xF9D1E8D1
 local CIGARETTE_STATE_HOLD_SMOKE_A = 0x2FEA41C9
 local CIGARETTE_STATE_HOLD_SMOKE_B = 0x4CD59202
 
 -- Teclas e botões vigiados para detecção automática ao vivo de Teclado/Mouse vs Controle
 local KBM_DETECT_KEYS: { string } = {
-	"W", "A", "S", "D", "SPACE", "SHIFT", "CTRL", "E", "F", "G", "H", "Q", "R",
+	"W", "A", "S", "D", "SPACE", "SHIFT", "CTRL", "C", "E", "F", "G", "H", "P", "Q", "R",
 	"TAB", "ENTER", "ESC", "LMB", "RMB", "UP", "DOWN", "LEFT", "RIGHT", "END",
 }
 local PAD_DETECT_BUTTONS: { string } = {
@@ -893,7 +893,7 @@ local cfg: SavedConfig = {
 	infinite_duration = true,
 	show_prompt = true,
 	mouth_smoke_mode = 1,
-	key_index = 1, -- "H"
+	key_index = 1, -- "C"
 	pad_index = 1, -- D-Pad Esquerda
 	debug_log = false,
 	any_non_phone_item = true,
@@ -1157,7 +1157,7 @@ end
 -- ============================================================================
 
 local function current_key_name(): string
-	return KEY_CHOICES[cfg.key_index] or "H"
+	return KEY_CHOICES[cfg.key_index] or "C"
 end
 
 local function update_active_input_device()
