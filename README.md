@@ -1,6 +1,6 @@
 # Infinite Cigarette & Hands-Free Mouth (GTA VI — VISE Luau)
 
-**Version:** 1.1.2 (Hotfix)  
+**Version:** 1.1.3 (Hotfix)  
 **Target Build:** GTA VI 1.0.2.1  
 **Requirement:** VISE (VI Script Extender) with `vise-luau` enabled
 
@@ -13,6 +13,9 @@
 - **Live Keyboard/Mouse ↔ Controller HUD & Menu:** Dynamically switches between native-style key caps and directional highlighted D-Pad / controller icons as you play.
 
 ## Changelog
+
+### v1.1.3 (Interaction safety)
+Only the four built-in item IDs can trigger refills. The mod waits for a valid task object and usage counters, ignores legacy learned IDs and stops clearing the task when the item changes. Unsupported models may receive no refill. Keep your settings and saved poses.
 
 ### v1.1.2 (Stability hotfix)
 Removed a native object lookup that failed when the game had a held prop but no item ID. The mod now waits for the game to identify the item before reading usage counters. Unrelated interactions skip those counters entirely.

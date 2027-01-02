@@ -1255,14 +1255,6 @@ local function get_entity_model64(ent: string): string
 	return ""
 end
 
-local function get_entity_model32(ent: string): number
-	local ok, m = ncall("ENTITY::GET_ENTITY_MODEL", "h->u32", ent)
-	if ok and type(m) == "number" then
-		return m
-	end
-	return 0
-end
-
 local function hex32(v: number): string
 	if v < 0 then
 		v = v + 0x100000000
@@ -1553,29 +1545,10 @@ end
 -- Detecção de Item Interaction e Cigarro
 -- ============================================================================
 
-local function is_phone_entity(ped: string, ent: string?): boolean
-	if not valid_handle(ent) then
-		return false
-	end
-	local ok_pm, phone_model = ncall("MOBILE::_GET_MOBILE_PHONE_MODEL_FOR_PED", "h->u32", ped)
-	if not ok_pm or type(phone_model) ~= "number" or phone_model == 0 then
-		return false
-	end
-	return get_entity_model32(ent :: string) == phone_model
-end
-
 local function find_held_item_prop(ped: string): (string?, string)
 	local ok_tp, tprop = ncall("TASK::_GET_ITEM_INTERACTION_PROP_ENTITY", "h,i32->h", ped, 0)
 	if ok_tp and valid_handle(tprop) and entity_exists(tprop) then
 		return tprop, "task"
-	end
-	local ok_r, rprop = ncall("ENTITY::_GET_ENTITY_ATTACHED_TO_PED_RIGHT_HAND", "h->h", ped)
-	if ok_r and valid_handle(rprop) and entity_exists(rprop) then
-		return rprop, "right"
-	end
-	local ok_l, lprop = ncall("ENTITY::_GET_ENTITY_ATTACHED_TO_PED_LEFT_HAND", "h->h", ped)
-	if ok_l and valid_handle(lprop) and entity_exists(lprop) then
-		return lprop, "left"
 	end
 	return nil, "none"
 end
@@ -1589,21 +1562,19 @@ local function is_running_item_interaction(ped: string): boolean
 	return ok2 and running2 == true
 end
 
-local function read_interaction_telemetry(ped: string): (number, number, number, number)
-	local item_id = 0
+-- Only the current task may authorize changes. A missing ID ends the hand session.
+local function current_smokeable(ped: string): number
+	local ok, id = ncall("TASK::GET_ITEM_INTERACTION_ITEM_ID", "h,b->u32", ped, false)
+	if ok and type(id) == "number" and SMOKEABLES[id] ~= nil then
+		return id
+	end
+	return 0
+end
+
+local function read_interaction_telemetry(ped: string): (number, number, number)
 	local state_hash = 0
 	local variant = 0
 	local item_count = -1
-	local ok_id, id_val = ncall("TASK::GET_ITEM_INTERACTION_ITEM_ID", "h,b->u32", ped, false)
-	if ok_id and type(id_val) == "number" and id_val ~= 0 then
-		item_id = id_val
-	else
-		local ok_id2, id_val2 = ncall("TASK::GET_ITEM_INTERACTION_ITEM_ID", "h,b->u32", ped, true)
-		if ok_id2 and type(id_val2) == "number" and id_val2 ~= 0 then
-			item_id = id_val2
-		end
-	end
-
 	local ok_st, st_val = ncall("TASK::GET_ITEM_INTERACTION_STATE", "h->u32", ped)
 	if ok_st and type(st_val) == "number" then
 		state_hash = st_val
@@ -1619,7 +1590,7 @@ local function read_interaction_telemetry(ped: string): (number, number, number,
 		item_count = cnt_val
 	end
 
-	return item_id, state_hash, variant, item_count
+	return state_hash, variant, item_count
 end
 
 -- A held prop may exist before its item data does. Wait for a task ID
@@ -1708,26 +1679,16 @@ local function get_idle_state_for(item_id: number): number
 	return CIGARETTE_STATE_IDLE
 end
 
-local function is_cigarette_session(ped: string, prop: string?, item_id: number): boolean
-	if is_phone_entity(ped, prop) then
-		return false
+local function matches_smokeable(item_id: number, model: string): boolean
+	if item_id == CIGARETTE_ITEM_ID then
+		return model == CIGARETTE_LIT_MODEL
+	elseif item_id == VAPE_ITEM_ID then
+		return model == "0x062C98419A15F437"
+	elseif item_id == CIGAR_ITEM_ID then
+		return model == "0xC3FD797A0FA6A16C"
 	end
-	if item_id ~= 0 then
-		if SMOKEABLES[item_id] ~= nil or cfg.known_cig_items[hex32(item_id)] == true then
-			return true
-		end
-	end
-	-- Caso transitório: logo ao abrir o maço de cigarro antes de item_id popular
-	if item_id == 0 and prop ~= nil then
-		local m = get_entity_model64(prop)
-		if m == CIGARETTE_PACK_MODEL or m == CIGARETTE_LIT_MODEL
-			or m == "0x062C98419A15F437" -- Driip Vape
-			or m == "0xC3FD797A0FA6A16C" -- Macizo Cigar
-		then
-			return true
-		end
-	end
-	return false
+	-- Joint models are not mapped. Require a live task prop and a valid use limit.
+	return item_id == JOINT_ITEM_ID and model ~= "" and model ~= CIGARETTE_PACK_MODEL
 end
 
 -- ============================================================================
@@ -1943,11 +1904,6 @@ local function start_put_in_mouth(ped: string)
 	if pmodel_now ~= "" then
 		load_pose_for_model(pmodel_now, mouth_item_kind)
 	end
-	if s.item_id ~= 0 then
-		cfg.known_cig_items[hex32(s.item_id)] = true
-		save_config()
-	end
-
 	local prop: string? = nil
 	local ok_take, taken = ncall("TASK::_TAKE_ITEM_INTERACTION_ENTITY", "h,b->h", ped, false)
 	if ok_take and valid_handle(taken) and entity_exists(taken) then
@@ -1955,7 +1911,7 @@ local function start_put_in_mouth(ped: string)
 		log_dbg("Prop tomado via _TAKE_ITEM_INTERACTION_ENTITY (model=" .. get_entity_model64(taken) .. ")")
 	else
 		local held, where = find_held_item_prop(ped)
-		if held ~= nil then
+		if held ~= nil and get_entity_model64(held) == s.prop_model then
 			prop = held
 			log_dbg("Prop capturado da mão (" .. where .. ", model=" .. get_entity_model64(held) .. ")")
 		end
@@ -2012,7 +1968,7 @@ local function tick_to_mouth(ped: string)
 	end
 
 	local running = is_running_item_interaction(ped)
-	if running and transition_clear_calls < 6 and (elapsed_s - transition_started_s) < 0.8 then
+	if running and current_smokeable(ped) == s.item_id and transition_clear_calls < 6 and (elapsed_s - transition_started_s) < 0.8 then
 		transition_clear_calls += 1
 		ncall("TASK::_TASK_CLEAR_ITEM_INTERACTION", "h,b,b,b->h", ped, false, true, false)
 	end
@@ -3080,50 +3036,44 @@ end
 -- Helper para monitorar e manter infinito qualquer cigarro aceso na mão
 -- ============================================================================
 
+local function reset_hand_session()
+	if mode == MODE_HAND then
+		mode = MODE_IDLE
+	end
+	session = nil
+	cig_lit_ready = false
+	puff_active = false
+	hit_limit_at_s = 0
+	manual_drop_until_s = 0
+	prev_non_drop_state = 0
+	logged_item_info_key = ""
+end
+
 local function update_hand_cigarette(ped: string): boolean
-	local running = is_running_item_interaction(ped)
-	if not running then
-		if mode == MODE_HAND then
-			local s = session
-			log_info(string.format(
-				"Interação encerrada/descartada nativamente (item=%s, ultimo state=%s, duracao=%.1fs).",
-				if s ~= nil then hex32(s.item_id) else "0x0",
-				if s ~= nil then hex32(s.last_state) else "0x0",
-				if s ~= nil then (elapsed_s - s.active_since) else 0.0
-			))
-			mode = MODE_IDLE
-			session = nil
-			cig_lit_ready = false
-			puff_active = false
-			hit_limit_at_s = 0.0
-			prev_non_drop_state = 0
-			logged_item_info_key = ""
-		elseif session ~= nil and mode == MODE_MOUTH then
-			cig_lit_ready = false
-			puff_active = false
-			hit_limit_at_s = 0.0
-			prev_non_drop_state = 0
-			logged_item_info_key = ""
-		end
-		return false
-	end
-
-	local prop, hand_where = find_held_item_prop(ped)
-	local item_id, st_hash, variant, item_cnt = read_interaction_telemetry(ped)
-
-	if not is_cigarette_session(ped, prop, item_id) then
-		if mode == MODE_HAND then
-			mode = MODE_IDLE
-			cig_lit_ready = false
-			puff_active = false
-		end
-		return false
-	end
-
-	local use_cnt, use_lim, use_rat = read_smokeable_usage(item_id, prop)
-	local prop_model = if prop ~= nil then get_entity_model64(prop) else ""
+	local item_id = if is_running_item_interaction(ped) then current_smokeable(ped) else 0
 	local def = get_smokeable_def(item_id)
-	local item_kind = if def ~= nil then def.kind else "cigarette"
+	if def == nil then
+		reset_hand_session()
+		return false
+	end
+
+	-- Never borrow a phone, photo or other object from either hand.
+	local prop, hand_where = find_held_item_prop(ped)
+	local prop_model = if prop ~= nil then get_entity_model64(prop) else ""
+	if not matches_smokeable(item_id, prop_model) then
+		reset_hand_session()
+		return false
+	end
+	local use_cnt, use_lim, use_rat = read_smokeable_usage(item_id, prop)
+	if use_cnt < 0 or use_lim <= 1 then
+		reset_hand_session()
+		return false
+	end
+	if session ~= nil and session.item_id ~= item_id then
+		reset_hand_session()
+	end
+	local st_hash, variant, item_cnt = read_interaction_telemetry(ped)
+	local item_kind = def.kind
 
 	if session == nil then
 		session = {
@@ -3374,4 +3324,4 @@ if type(vise.on_unload) == "function" then
 	end)
 end
 
-log_info("Loaded v1.1.2! All Smokeables (Cigarette/Cigar/Joint/Vape) + Long-Puff Buffs | 15 languages | Auto KBM/Pad | Menu: END")
+log_info("Loaded v1.1.3! All Smokeables (Cigarette/Cigar/Joint/Vape) + Long-Puff Buffs | 15 languages | Auto KBM/Pad | Menu: END")
