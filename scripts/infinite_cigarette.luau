@@ -137,7 +137,7 @@ local I18N: { [string]: LangTable } = {
 		mod_title = "Infinite Cigarette",
 		prompt_put_mouth = "PUT IN MOUTH",
 		prompt_drop_mouth = "DROP FROM MOUTH",
-		notify_loaded = "Infinite Cigarette v1.1.1 active | END: Menu",
+		notify_loaded = "Infinite Cigarette v1.1.2 active | END: Menu",
 		notify_in_mouth = "Cigarette in mouth — hands free!",
 		notify_discarded = "Mouth cigarette dropped.",
 		notify_no_mouth_cig = "No cigarette in mouth.",
@@ -184,7 +184,7 @@ local I18N: { [string]: LangTable } = {
 		mod_title = "Cigarro Infinito",
 		prompt_put_mouth = "COLOCAR NA BOCA",
 		prompt_drop_mouth = "DESCARTAR DA BOCA",
-		notify_loaded = "Cigarro Infinito v1.1.1 ativo | END: Menu",
+		notify_loaded = "Cigarro Infinito v1.1.2 ativo | END: Menu",
 		notify_in_mouth = "Cigarro na boca — mão livre!",
 		notify_discarded = "Cigarro da boca descartado.",
 		notify_no_mouth_cig = "Nenhum cigarro na boca.",
@@ -231,7 +231,7 @@ local I18N: { [string]: LangTable } = {
 		mod_title = "Cigarrillo Infinito",
 		prompt_put_mouth = "PONER EN LA BOCA",
 		prompt_drop_mouth = "TIRAR DE LA BOCA",
-		notify_loaded = "Cigarrillo Infinito v1.1.1 activo | END: Menú",
+		notify_loaded = "Cigarrillo Infinito v1.1.2 activo | END: Menú",
 		notify_in_mouth = "Cigarrillo en la boca — ¡manos libres!",
 		notify_discarded = "Cigarrillo de la boca tirado.",
 		notify_no_mouth_cig = "No hay cigarrillo en la boca.",
@@ -278,7 +278,7 @@ local I18N: { [string]: LangTable } = {
 		mod_title = "Cigarette Infinie",
 		prompt_put_mouth = "METTRE EN BOUCHE",
 		prompt_drop_mouth = "JETER DE LA BOUCHE",
-		notify_loaded = "Cigarette Infinie v1.1.1 actif | END : Menu",
+		notify_loaded = "Cigarette Infinie v1.1.2 actif | END : Menu",
 		notify_in_mouth = "Cigarette en bouche — mains libres !",
 		notify_discarded = "Cigarette jetée.",
 		notify_no_mouth_cig = "Aucune cigarette en bouche.",
@@ -325,7 +325,7 @@ local I18N: { [string]: LangTable } = {
 		mod_title = "Unendliche Zigarette",
 		prompt_put_mouth = "IN DEN MUND NEHMEN",
 		prompt_drop_mouth = "AUS MUND WERFEN",
-		notify_loaded = "Unendliche Zigarette v1.1.1 aktiv | END: Menü",
+		notify_loaded = "Unendliche Zigarette v1.1.2 aktiv | END: Menü",
 		notify_in_mouth = "Zigarette im Mund — Hände frei!",
 		notify_discarded = "Zigarette weggeworfen.",
 		notify_no_mouth_cig = "Keine Zigarette im Mund.",
@@ -372,7 +372,7 @@ local I18N: { [string]: LangTable } = {
 		mod_title = "Sigaretta Infinita",
 		prompt_put_mouth = "METTI IN BOCCA",
 		prompt_drop_mouth = "GETTA DALLA BOCCA",
-		notify_loaded = "Sigaretta Infinita v1.1.1 attiva | END: Menu",
+		notify_loaded = "Sigaretta Infinita v1.1.2 attiva | END: Menu",
 		notify_in_mouth = "Sigaretta in bocca — mani libere!",
 		notify_discarded = "Sigaretta gettata.",
 		notify_no_mouth_cig = "Nessuna sigaretta in bocca.",
@@ -419,7 +419,7 @@ local I18N: { [string]: LangTable } = {
 		mod_title = "Nieskończony Papieros",
 		prompt_put_mouth = "WŁÓŻ DO UST",
 		prompt_drop_mouth = "WYRZUĆ Z UST",
-		notify_loaded = "Nieskończony Papieros v1.1.1 aktywny | END: Menu",
+		notify_loaded = "Nieskończony Papieros v1.1.2 aktywny | END: Menu",
 		notify_in_mouth = "Papieros w ustach — wolne ręce!",
 		notify_discarded = "Papieros wyrzucony.",
 		notify_no_mouth_cig = "Brak papierosa w ustach.",
@@ -466,7 +466,7 @@ local I18N: { [string]: LangTable } = {
 		mod_title = "Бесконечная Сигарета",
 		prompt_put_mouth = "ВЗЯТЬ В ЗУБЫ",
 		prompt_drop_mouth = "ВЫБРОСИТЬ ИЗО РТА",
-		notify_loaded = "Бесконечная Сигарета v1.1.1 активна | END: Меню",
+		notify_loaded = "Бесконечная Сигарета v1.1.2 активна | END: Меню",
 		notify_in_mouth = "Сигарета в зубах — руки свободны!",
 		notify_discarded = "Сигарета выброшена.",
 		notify_no_mouth_cig = "Во рту нет сигареты.",
@@ -513,7 +513,7 @@ local I18N: { [string]: LangTable } = {
 		mod_title = "無限タバコ",
 		prompt_put_mouth = "口にくわえる",
 		prompt_drop_mouth = "口から捨てる",
-		notify_loaded = "無限タバコ v1.1.1 有効 | END: メニュー",
+		notify_loaded = "無限タバコ v1.1.2 有効 | END: メニュー",
 		notify_in_mouth = "タバコをくわえました — 両手フリー！",
 		notify_discarded = "口のタバコを捨てました。",
 		notify_no_mouth_cig = "口にタバコがありません。",
@@ -560,7 +560,7 @@ local I18N: { [string]: LangTable } = {
 		mod_title = "무한 담배",
 		prompt_put_mouth = "입에 물기",
 		prompt_drop_mouth = "입에서 버리기",
-		notify_loaded = "무한 담배 v1.1.1 활성화 | END: 메뉴",
+		notify_loaded = "무한 담배 v1.1.2 활성화 | END: 메뉴",
 		notify_in_mouth = "담배를 입에 물었습니다 — 양손 자유!",
 		notify_discarded = "입의 담배를 버렸습니다.",
 		notify_no_mouth_cig = "입에 담배가 없습니다.",
@@ -607,7 +607,7 @@ local I18N: { [string]: LangTable } = {
 		mod_title = "无限香烟",
 		prompt_put_mouth = "叼在嘴里",
 		prompt_drop_mouth = "吐掉",
-		notify_loaded = "无限香烟 v1.1.1 已启用 | END: 菜单",
+		notify_loaded = "无限香烟 v1.1.2 已启用 | END: 菜单",
 		notify_in_mouth = "香烟已叼在嘴里 — 解放双手！",
 		notify_discarded = "已丢弃嘴里的香烟。",
 		notify_no_mouth_cig = "嘴里没有香烟。",
@@ -654,7 +654,7 @@ local I18N: { [string]: LangTable } = {
 		mod_title = "無限香菸",
 		prompt_put_mouth = "叼在嘴裡",
 		prompt_drop_mouth = "吐掉",
-		notify_loaded = "無限香菸 v1.1.1 已啟用 | END: 選單",
+		notify_loaded = "無限香菸 v1.1.2 已啟用 | END: 選單",
 		notify_in_mouth = "香菸已叼在嘴裡 — 解放雙手！",
 		notify_discarded = "已丟棄嘴裡的香菸。",
 		notify_no_mouth_cig = "嘴裡沒有香菸。",
@@ -701,7 +701,7 @@ local I18N: { [string]: LangTable } = {
 		mod_title = "Sonsuz Sigara",
 		prompt_put_mouth = "AĞZA AL",
 		prompt_drop_mouth = "AĞIZDAN AT",
-		notify_loaded = "Sonsuz Sigara v1.1.1 aktif | END: Menü",
+		notify_loaded = "Sonsuz Sigara v1.1.2 aktif | END: Menü",
 		notify_in_mouth = "Sigara ağızda — eller serbest!",
 		notify_discarded = "Ağızdaki sigara atıldı.",
 		notify_no_mouth_cig = "Ağızda sigara yok.",
@@ -748,7 +748,7 @@ local I18N: { [string]: LangTable } = {
 		mod_title = "سيجارة لا نهائية",
 		prompt_put_mouth = "ضع في الفم",
 		prompt_drop_mouth = "ارمِ من الفم",
-		notify_loaded = "سيجارة لا نهائية v1.1.1 مفعلة | END: القائمة",
+		notify_loaded = "سيجارة لا نهائية v1.1.2 مفعلة | END: القائمة",
 		notify_in_mouth = "السيجارة في الفم — اليد حرة!",
 		notify_discarded = "تم رمي السيجارة.",
 		notify_no_mouth_cig = "لا توجد سيجارة في الفم.",
@@ -795,7 +795,7 @@ local I18N: { [string]: LangTable } = {
 		mod_title = "Thuốc Lá Vô Hạn",
 		prompt_put_mouth = "NGẬM VÀO MIỆNG",
 		prompt_drop_mouth = "VỨT KHỎI MIỆNG",
-		notify_loaded = "Thuốc Lá Vô Hạn v1.1.1 đã bật | END: Menu",
+		notify_loaded = "Thuốc Lá Vô Hạn v1.1.2 đã bật | END: Menu",
 		notify_in_mouth = "Đã ngậm thuốc — rảnh tay!",
 		notify_discarded = "Đã vứt điếu thuốc.",
 		notify_no_mouth_cig = "Không có thuốc trên miệng.",
@@ -1589,15 +1589,11 @@ local function is_running_item_interaction(ped: string): boolean
 	return ok2 and running2 == true
 end
 
-local function read_interaction_telemetry(ped: string, prop: string?): (number, number, number, number, number, number, number)
+local function read_interaction_telemetry(ped: string): (number, number, number, number)
 	local item_id = 0
 	local state_hash = 0
 	local variant = 0
 	local item_count = -1
-	local use_count = -1
-	local use_limit = -1
-	local use_ratio = -1.0
-
 	local ok_id, id_val = ncall("TASK::GET_ITEM_INTERACTION_ITEM_ID", "h,b->u32", ped, false)
 	if ok_id and type(id_val) == "number" and id_val ~= 0 then
 		item_id = id_val
@@ -1623,19 +1619,17 @@ local function read_interaction_telemetry(ped: string, prop: string?): (number, 
 		item_count = cnt_val
 	end
 
-	if prop ~= nil and entity_exists(prop) then
-		if item_id == 0 then
-			local ok_oh, oh = ncall("ENTITY::_GET_OBJECT_ITEM_HASH", "h->u32", prop)
-			if ok_oh and type(oh) == "number" and oh ~= 0 then
-				item_id = oh
-			end
-		end
-		if item_id == 0 then
-			local ok_ot, ot = ncall("OBJECT::_GET_OBJECT_ITEM_TYPE_HASH", "h->u32", prop)
-			if ok_ot and type(ot) == "number" and ot ~= 0 then
-				item_id = ot
-			end
-		end
+	return item_id, state_hash, variant, item_count
+end
+
+-- A held prop may exist before its item data does. Wait for a task ID
+-- instead of querying object metadata during equip or discard.
+local function read_smokeable_usage(item_id: number, prop: string?): (number, number, number)
+	local use_count = -1
+	local use_limit = -1
+	local use_ratio = -1.0
+
+	if item_id ~= 0 and prop ~= nil and entity_exists(prop) then
 		local ok_uc, uc = ncall("OBJECT::_GET_ENTITY_ITEM_USE_COUNT", "h->i32", prop)
 		if ok_uc and type(uc) == "number" then
 			use_count = uc
@@ -1650,7 +1644,7 @@ local function read_interaction_telemetry(ped: string, prop: string?): (number, 
 		end
 	end
 
-	return item_id, state_hash, variant, item_count, use_count, use_limit, use_ratio
+	return use_count, use_limit, use_ratio
 end
 
 local function get_smokeable_def(item_id: number): SmokeableDef?
@@ -3115,7 +3109,7 @@ local function update_hand_cigarette(ped: string): boolean
 	end
 
 	local prop, hand_where = find_held_item_prop(ped)
-	local item_id, st_hash, variant, item_cnt, use_cnt, use_lim, use_rat = read_interaction_telemetry(ped, prop)
+	local item_id, st_hash, variant, item_cnt = read_interaction_telemetry(ped)
 
 	if not is_cigarette_session(ped, prop, item_id) then
 		if mode == MODE_HAND then
@@ -3126,6 +3120,7 @@ local function update_hand_cigarette(ped: string): boolean
 		return false
 	end
 
+	local use_cnt, use_lim, use_rat = read_smokeable_usage(item_id, prop)
 	local prop_model = if prop ~= nil then get_entity_model64(prop) else ""
 	local def = get_smokeable_def(item_id)
 	local item_kind = if def ~= nil then def.kind else "cigarette"
@@ -3379,4 +3374,4 @@ if type(vise.on_unload) == "function" then
 	end)
 end
 
-log_info("Loaded v1.1.1! All Smokeables (Cigarette/Cigar/Joint/Vape) + Long-Puff Buffs | 15 languages | Auto KBM/Pad | Menu: END")
+log_info("Loaded v1.1.2! All Smokeables (Cigarette/Cigar/Joint/Vape) + Long-Puff Buffs | 15 languages | Auto KBM/Pad | Menu: END")
