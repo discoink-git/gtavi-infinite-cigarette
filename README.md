@@ -1,6 +1,6 @@
 # Infinite Cigarette & Hands-Free Mouth (GTA VI — VISE Luau)
 
-**Version:** 1.1.1 (Hotfix)  
+**Version:** 1.1.2 (Hotfix)  
 **Target Build:** GTA VI 1.0.2.1  
 **Requirement:** VISE (VI Script Extender) with `vise-luau` enabled
 
@@ -13,6 +13,9 @@
 - **Live Keyboard/Mouse ↔ Controller HUD & Menu:** Dynamically switches between native-style key caps and directional highlighted D-Pad / controller icons as you play.
 
 ## Changelog
+
+### v1.1.2 (Stability hotfix)
+Removed a native object lookup that failed when the game had a held prop but no item ID. The mod now waits for the game to identify the item before reading usage counters. Unrelated interactions skip those counters entirely.
 
 ### v1.1.1 (Hotfix)
 - Fixed mouth attachment orientation for **Cigarettes**, **Macizo Cigar**, and **Joint** (rotated 180° on Yaw so the orange filter / mouthpiece sits inside the mouth and the burning tip points outward, with adjusted depth and tip smoke offset).
